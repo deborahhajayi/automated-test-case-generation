@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>QuadraticSolver.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">automated-test-case-generation</a> &gt; <a href="index.source.html" class="el_package">com.testing.quadratic</a> &gt; <span class="el_source">QuadraticSolver.java</span></div><h1>QuadraticSolver.java</h1><pre class="source lang-java linenums">
+package com.testing.quadratic;
+
+<span class="fc" id="L4">public class QuadraticSolver {</span>
+
+<span class="fc" id="L6">    public enum SolutionType {</span>
+<span class="fc" id="L7">        TWO_REAL_ROOTS,</span>
+<span class="fc" id="L8">        REPEATED_REAL_ROOT,</span>
+<span class="fc" id="L9">        COMPLEX_ROOTS,</span>
+<span class="fc" id="L10">        LINEAR,</span>
+<span class="fc" id="L11">        NO_SOLUTION,</span>
+<span class="fc" id="L12">        INFINITE_SOLUTIONS</span>
+    }
+
+    public static class Result {
+        private final SolutionType type;
+        private final double root1Real;
+        private final double root1Imaginary;
+        private final double root2Real;
+        private final double root2Imaginary;
+
+        public Result(
+                SolutionType type,
+                double root1Real,
+                double root1Imaginary,
+                double root2Real,
+<span class="fc" id="L27">                double root2Imaginary) {</span>
+
+<span class="fc" id="L29">            this.type = type;</span>
+<span class="fc" id="L30">            this.root1Real = root1Real;</span>
+<span class="fc" id="L31">            this.root1Imaginary = root1Imaginary;</span>
+<span class="fc" id="L32">            this.root2Real = root2Real;</span>
+<span class="fc" id="L33">            this.root2Imaginary = root2Imaginary;</span>
+<span class="fc" id="L34">        }</span>
+
+        public SolutionType getType() {
+<span class="fc" id="L37">            return type;</span>
+        }
+
+        public double getRoot1Real() {
+<span class="fc" id="L41">            return root1Real;</span>
+        }
+
+        public double getRoot1Imaginary() {
+<span class="fc" id="L45">            return root1Imaginary;</span>
+        }
+
+        public double getRoot2Real() {
+<span class="fc" id="L49">            return root2Real;</span>
+        }
+
+        public double getRoot2Imaginary() {
+<span class="fc" id="L53">            return root2Imaginary;</span>
+        }
+    }
+
+    public Result solve(double a, double b, double c) {
+
+        // Reject non-finite coefficients
+<span class="fc bfc" id="L60" title="All 2 branches covered.">        if (!Double.isFinite(a)</span>
+<span class="fc bfc" id="L61" title="All 2 branches covered.">                || !Double.isFinite(b)</span>
+<span class="pc bpc" id="L62" title="1 of 2 branches missed.">                || !Double.isFinite(c)) {</span>
+<span class="fc" id="L63">            throw new IllegalArgumentException(</span>
+                    &quot;Coefficients must be finite numbers.&quot;);
+        }
+
+        // Case 1: a = 0, so the equation is not quadratic
+<span class="fc bfc" id="L68" title="All 2 branches covered.">        if (a == 0) {</span>
+
+            // Case 2: b = 0 as well
+<span class="fc bfc" id="L71" title="All 2 branches covered.">            if (b == 0) {</span>
+
+                // 0 = 0: infinitely many solutions
+<span class="fc bfc" id="L74" title="All 2 branches covered.">                if (c == 0) {</span>
+<span class="fc" id="L75">                    return new Result(</span>
+                            SolutionType.INFINITE_SOLUTIONS,
+                            0, 0, 0, 0);
+                }
+
+                // Non-zero constant: no solution
+<span class="fc" id="L81">                return new Result(</span>
+                        SolutionType.NO_SOLUTION,
+                        0, 0, 0, 0);
+            }
+
+            // Linear equation: bx + c = 0
+<span class="fc" id="L87">            double root = -c / b;</span>
+
+<span class="fc" id="L89">            return new Result(</span>
+                    SolutionType.LINEAR,
+                    root, 0, root, 0);
+        }
+
+        // Calculate the discriminant
+<span class="fc" id="L95">        double discriminant = b * b - 4 * a * c;</span>
+
+        // Case 3: two distinct real roots
+<span class="fc bfc" id="L98" title="All 2 branches covered.">        if (discriminant &gt; 0) {</span>
+
+<span class="fc" id="L100">            double sqrtD = Math.sqrt(discriminant);</span>
+
+<span class="fc" id="L102">            double root1 = (-b + sqrtD) / (2 * a);</span>
+<span class="fc" id="L103">            double root2 = (-b - sqrtD) / (2 * a);</span>
+
+<span class="fc" id="L105">            return new Result(</span>
+                    SolutionType.TWO_REAL_ROOTS,
+                    root1, 0, root2, 0);
+        }
+
+        // Case 4: one repeated real root
+<span class="fc bfc" id="L111" title="All 2 branches covered.">        if (discriminant == 0) {</span>
+
+<span class="fc" id="L113">            double root = -b / (2 * a);</span>
+
+<span class="fc" id="L115">            return new Result(</span>
+                    SolutionType.REPEATED_REAL_ROOT,
+                    root, 0, root, 0);
+        }
+
+        // Case 5: two complex conjugate roots
+<span class="fc" id="L121">        double realPart = -b / (2 * a);</span>
+<span class="fc" id="L122">        double imaginaryPart =</span>
+<span class="fc" id="L123">                Math.sqrt(-discriminant) / (2 * Math.abs(a));</span>
+
+<span class="fc" id="L125">        return new Result(</span>
+                SolutionType.COMPLEX_ROOTS,
+                realPart, imaginaryPart,
+                realPart, -imaginaryPart);
+    }
+}
+
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.12.202403310830</span></div></body></html>

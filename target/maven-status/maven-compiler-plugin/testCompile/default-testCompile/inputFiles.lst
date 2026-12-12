@@ -1,0 +1,9 @@
+/Users/ruby/Downloads/automated-test-case-generation/src/test/java/com/testing/dateconverter/DateConverterTest.java
+/Users/ruby/Downloads/automated-test-case-generation/src/test/java/com/testing/dateconverter/cpt/DateConverterCategoryPartitionTest.java
+/Users/ruby/Downloads/automated-test-case-generation/src/test/java/com/testing/dateconverter/ct/DateConverterCombinatorialTest.java
+/Users/ruby/Downloads/automated-test-case-generation/src/test/java/com/testing/dateconverter/mt/DateConverterMetamorphicTest.java
+/Users/ruby/Downloads/automated-test-case-generation/src/test/java/com/testing/generation/PairwiseGenerator.java
+/Users/ruby/Downloads/automated-test-case-generation/src/test/java/com/testing/quadratic/QuadraticSolverTest.java
+/Users/ruby/Downloads/automated-test-case-generation/src/test/java/com/testing/quadratic/cpt/QuadraticCategoryPartitionTest.java
+/Users/ruby/Downloads/automated-test-case-generation/src/test/java/com/testing/quadratic/ct/QuadraticCombinatorialTest.java
+/Users/ruby/Downloads/automated-test-case-generation/src/test/java/com/testing/quadratic/mt/QuadraticMetamorphicTest.java
