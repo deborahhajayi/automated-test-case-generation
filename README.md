@@ -1,33 +1,33 @@
-Automated Test Case Generation
+###Automated Test Case Generation
 
-Project Overview
+##Project Overview
 
 This project compares three automated test case generation techniques: Combinatorial Testing (CT), Category-Partition Testing (CPT), and Metamorphic Testing (MT).
 
 The techniques are evaluated using two Java applications:
 
-Quadratic Equation Solver
+- Quadratic Equation Solver
 
-Date Format Converter
+- Date Format Converter
 
-Technologies
+##Technologies:
 
-Java 11
+- Java 11
 
-Maven
+- Maven
 
-JUnit 5
+- JUnit 5
 
-JaCoCo
+- JaCoCo
 
-PIT Mutation Testing
+- PIT Mutation Testing
 
-Project Structure
+##Project Structure
 
-src/main/java/: Application source code.
+- src/main/java/: Application source code.
 
-src/test/java/: Baseline tests and automated test generation implementations.
+- src/test/java/: Baseline tests and automated test generation implementations.
 
-pom.xml: Maven configuration and dependencies.
+- pom.xml: Maven configuration and dependencies.
 
-results/: Screenshots of results from Jacoco and PIT
+- results: Screenshots of results from Jacoco and PIT : https://docs.google.com/document/d/19cXUbka_Qsv8XC4X165eZ1-D0A9PNusNxVE7HcQPGfA/edit?usp=sharing 
