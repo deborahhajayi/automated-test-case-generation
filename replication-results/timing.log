@@ -1,0 +1,154 @@
+Quadratic CT generated 10 pairwise tests.
+Date Converter CT generated 9 pairwise tests.
+Quadratic CT generated 10 pairwise tests.
+Date Converter CT generated 9 pairwise tests.
+Quadratic CT generated 10 pairwise tests.
+Date Converter CT generated 9 pairwise tests.
+Quadratic CT generated 10 pairwise tests.
+Date Converter CT generated 9 pairwise tests.
+Quadratic CT generated 10 pairwise tests.
+Date Converter CT generated 9 pairwise tests.
+
+========== TIMING RUN 1/5 ==========
+
+Running Quadratic Baseline...
+Completed in 0.072000 seconds
+
+Running Quadratic CT...
+Completed in 0.088000 seconds
+
+Running Quadratic CPT...
+Completed in 0.059000 seconds
+
+Running Quadratic MT...
+Completed in 0.055000 seconds
+
+Running Date Baseline...
+Completed in 0.083000 seconds
+
+Running Date CT...
+Completed in 0.095000 seconds
+
+Running Date CPT...
+Completed in 0.075000 seconds
+
+Running Date MT...
+Completed in 0.066000 seconds
+
+========== TIMING RUN 2/5 ==========
+
+Running Quadratic Baseline...
+Completed in 0.072000 seconds
+
+Running Quadratic CT...
+Completed in 0.220000 seconds
+
+Running Quadratic CPT...
+Completed in 0.160000 seconds
+
+Running Quadratic MT...
+Completed in 0.246000 seconds
+
+Running Date Baseline...
+Completed in 0.156000 seconds
+
+Running Date CT...
+Completed in 0.297000 seconds
+
+Running Date CPT...
+Completed in 0.114000 seconds
+
+Running Date MT...
+Completed in 0.151000 seconds
+
+========== TIMING RUN 3/5 ==========
+
+Running Quadratic Baseline...
+Completed in 0.075000 seconds
+
+Running Quadratic CT...
+Completed in 0.112000 seconds
+
+Running Quadratic CPT...
+Completed in 0.187000 seconds
+
+Running Quadratic MT...
+Completed in 0.084000 seconds
+
+Running Date Baseline...
+Completed in 0.105000 seconds
+
+Running Date CT...
+Completed in 0.124000 seconds
+
+Running Date CPT...
+Completed in 0.073000 seconds
+
+Running Date MT...
+Completed in 0.076000 seconds
+
+========== TIMING RUN 4/5 ==========
+
+Running Quadratic Baseline...
+Completed in 0.064000 seconds
+
+Running Quadratic CT...
+Completed in 0.167000 seconds
+
+Running Quadratic CPT...
+Completed in 0.074000 seconds
+
+Running Quadratic MT...
+Completed in 0.427000 seconds
+
+Running Date Baseline...
+Completed in 0.077000 seconds
+
+Running Date CT...
+Completed in 0.245000 seconds
+
+Running Date CPT...
+Completed in 0.094000 seconds
+
+Running Date MT...
+Completed in 0.125000 seconds
+
+========== TIMING RUN 5/5 ==========
+
+Running Quadratic Baseline...
+Completed in 0.083000 seconds
+
+Running Quadratic CT...
+Completed in 0.146000 seconds
+
+Running Quadratic CPT...
+Completed in 0.078000 seconds
+
+Running Quadratic MT...
+Completed in 0.066000 seconds
+
+Running Date Baseline...
+Completed in 0.146000 seconds
+
+Running Date CT...
+Completed in 0.132000 seconds
+
+Running Date CPT...
+Completed in 0.085000 seconds
+
+Running Date MT...
+Completed in 0.066000 seconds
+
+========== TIMING SUMMARY ==========
+Quadratic  Baseline   Mean: 0.073200s  SD: 0.006112s
+Quadratic  CT         Mean: 0.146600s  SD: 0.045684s
+Quadratic  CPT        Mean: 0.111600s  SD: 0.051647s
+Quadratic  MT         Mean: 0.175600s  SD: 0.143600s
+Date       Baseline   Mean: 0.113400s  SD: 0.032240s
+Date       CT         Mean: 0.178600s  SD: 0.078191s
+Date       CPT        Mean: 0.088200s  SD: 0.014932s
+Date       MT         Mean: 0.096800s  SD: 0.034822s
+
+Saved:
+timing-results/raw-times.csv
+timing-results/timing-summary.csv

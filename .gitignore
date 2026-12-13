@@ -1,0 +1,15 @@
+target/
+.idea/
+*.iml
+.DS_Store
+.vscode/
+backups/
+results/
+.girignore
+coverage-results/previous-csv/
+# Older JaCoCo reports
+jacoco-results/baseline/
+jacoco-results/ct/
+jacoco-results/cpt/
+jacoco-results/mt/
+jacoco-results/combined/

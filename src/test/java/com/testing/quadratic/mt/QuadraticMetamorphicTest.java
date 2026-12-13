@@ -11,86 +11,122 @@ class QuadraticMetamorphicTest {
     private final QuadraticSolver solver = new QuadraticSolver();
     private static final double DELTA = 0.000001;
 
-    // Compare roots without assuming a particular order.
+    // Checks whether two equations have the same roots,
+    // without assuming a particular root order.
     private void assertSameRoots(
             QuadraticSolver.Result original,
             QuadraticSolver.Result transformed) {
 
         assertEquals(original.getType(), transformed.getType());
 
-        double originalRoot1 = original.getRoot1Real();
-        double originalRoot2 = original.getRoot2Real();
+        double r1 = original.getRoot1Real();
+        double r2 = original.getRoot2Real();
 
-        double transformedRoot1 = transformed.getRoot1Real();
-        double transformedRoot2 = transformed.getRoot2Real();
+        double t1 = transformed.getRoot1Real();
+        double t2 = transformed.getRoot2Real();
 
         boolean sameOrder =
-                Math.abs(originalRoot1 - transformedRoot1) < DELTA
-                && Math.abs(originalRoot2 - transformedRoot2) < DELTA;
+                Math.abs(r1 - t1) < DELTA
+                && Math.abs(r2 - t2) < DELTA;
 
         boolean reversedOrder =
-                Math.abs(originalRoot1 - transformedRoot2) < DELTA
-                && Math.abs(originalRoot2 - transformedRoot1) < DELTA;
+                Math.abs(r1 - t2) < DELTA
+                && Math.abs(r2 - t1) < DELTA;
 
         assertTrue(sameOrder || reversedOrder,
-                "The transformed equation should have the same roots.");
+                "The transformed equation should preserve the roots.");
     }
 
-    // Relation 1: Scaling coefficients preserves roots.
+    // Checks two expected roots without assuming their order.
+    private void assertRootsMatch(
+            double expected1,
+            double expected2,
+            QuadraticSolver.Result actual) {
+
+        double actual1 = actual.getRoot1Real();
+        double actual2 = actual.getRoot2Real();
+
+        boolean sameOrder =
+                Math.abs(expected1 - actual1) < DELTA
+                && Math.abs(expected2 - actual2) < DELTA;
+
+        boolean reversedOrder =
+                Math.abs(expected1 - actual2) < DELTA
+                && Math.abs(expected2 - actual1) < DELTA;
+
+        assertTrue(sameOrder || reversedOrder,
+                "The transformed equation should have the expected roots.");
+    }
+
+    // Relation 1: Multiplying all coefficients by a nonzero
+    // constant preserves the equation's roots.
     @Test
     void testScalingCoefficientsPreservesRoots() {
 
         QuadraticSolver.Result original =
                 solver.solve(1, -5, 6);
 
-        QuadraticSolver.Result scaled =
+        QuadraticSolver.Result transformed =
                 solver.solve(2, -10, 12);
 
-        assertSameRoots(original, scaled);
+        assertSameRoots(original, transformed);
     }
 
-    // Relation 2: Negating coefficients preserves roots.
+    // Relation 2: Shifting both roots by h transforms
+    // ax^2 + bx + c into:
+    // ax^2 + (b - 2ah)x + (ah^2 - bh + c).
     @Test
-    void testNegatingCoefficientsPreservesRoots() {
+    void testTranslatingRoots() {
+
+        double a = 1;
+        double b = -5;
+        double c = 6;
+        double h = 3;
 
         QuadraticSolver.Result original =
-                solver.solve(1, -5, 6);
+                solver.solve(a, b, c);
 
-        QuadraticSolver.Result negated =
-                solver.solve(-1, 5, -6);
+        double transformedB = b - 2 * a * h;
+        double transformedC = a * h * h - b * h + c;
 
-        assertSameRoots(original, negated);
+        QuadraticSolver.Result transformed =
+                solver.solve(a, transformedB, transformedC);
+
+        assertEquals(original.getType(), transformed.getType());
+
+        assertRootsMatch(
+                original.getRoot1Real() + h,
+                original.getRoot2Real() + h,
+                transformed
+        );
     }
 
-    // Relation 3: Sum of roots equals -b/a.
+    // Relation 3: Multiplying both roots by k transforms
+    // ax^2 + bx + c into ax^2 + bkx + ck^2.
     @Test
-    void testSumOfRootsRelation() {
+    void testScalingRoots() {
 
         double a = 1;
         double b = -5;
         double c = 6;
+        double k = 2;
 
-        QuadraticSolver.Result result = solver.solve(a, b, c);
+        QuadraticSolver.Result original =
+                solver.solve(a, b, c);
 
-        double rootSum =
-                result.getRoot1Real() + result.getRoot2Real();
+        QuadraticSolver.Result transformed =
+                solver.solve(
+                        a,
+                        b * k,
+                        c * k * k
+                );
 
-        assertEquals(-b / a, rootSum, DELTA);
-    }
+        assertEquals(original.getType(), transformed.getType());
 
-    // Relation 4: Product of roots equals c/a.
-    @Test
-    void testProductOfRootsRelation() {
-
-        double a = 1;
-        double b = -5;
-        double c = 6;
-
-        QuadraticSolver.Result result = solver.solve(a, b, c);
-
-        double rootProduct =
-                result.getRoot1Real() * result.getRoot2Real();
-
-        assertEquals(c / a, rootProduct, DELTA);
+        assertRootsMatch(
+                original.getRoot1Real() * k,
+                original.getRoot2Real() * k,
+                transformed
+        );
     }
 }

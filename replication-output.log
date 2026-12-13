@@ -1,0 +1,1983 @@
+
+==========================================
+STARTING FULL EXPERIMENT REPLICATION
+==========================================
+
+STEP 1: Running all tests and combined coverage
+[INFO] Scanning for projects...
+[INFO] Loaded 24866 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.testing:automated-test-case-generation >-------------
+[INFO] Building automated-test-case-generation 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ automated-test-case-generation ---
+[INFO] Deleting /Users/ruby/Downloads/automated-test-case-generation/target
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (default) @ automated-test-case-generation ---
+[INFO] argLine set to -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/jacoco.exec
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 3 source files with javac [debug target 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 9 source files with javac [debug target 11] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ automated-test-case-generation ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.testing.quadratic.mt.QuadraticMetamorphicTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.084 s -- in com.testing.quadratic.mt.QuadraticMetamorphicTest
+[INFO] Running com.testing.quadratic.cpt.QuadraticCategoryPartitionTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 s -- in com.testing.quadratic.cpt.QuadraticCategoryPartitionTest
+[INFO] Running com.testing.quadratic.ct.QuadraticCombinatorialTest
+Quadratic CT generated 10 pairwise tests.
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.053 s -- in com.testing.quadratic.ct.QuadraticCombinatorialTest
+[INFO] Running com.testing.quadratic.QuadraticSolverTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.testing.quadratic.QuadraticSolverTest
+[INFO] Running com.testing.dateconverter.mt.DateConverterMetamorphicTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.031 s -- in com.testing.dateconverter.mt.DateConverterMetamorphicTest
+[INFO] Running com.testing.dateconverter.cpt.DateConverterCategoryPartitionTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in com.testing.dateconverter.cpt.DateConverterCategoryPartitionTest
+[INFO] Running com.testing.dateconverter.ct.DateConverterCombinatorialTest
+Date Converter CT generated 9 pairwise tests.
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.020 s -- in com.testing.dateconverter.ct.DateConverterCombinatorialTest
+[INFO] Running com.testing.dateconverter.DateConverterTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in com.testing.dateconverter.DateConverterTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 69, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (default-cli) @ automated-test-case-generation ---
+[INFO] Loading execution data file /Users/ruby/Downloads/automated-test-case-generation/target/jacoco.exec
+[INFO] Analyzed bundle 'automated-test-case-generation' with 5 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.520 s
+[INFO] Finished at: 2026-12-13T09:54:14-05:00
+[INFO] ------------------------------------------------------------------------
+
+Test report files: 8
+Total tests executed: 69
+PASS: All 69 tests were executed.
+Combined JaCoCo report saved.
+
+STEP 2: Running individual JaCoCo experiments
+
+========================================
+Running baseline-quadratic
+Test class: com.testing.quadratic.QuadraticSolverTest
+========================================
+[INFO] Scanning for projects...
+[INFO] Loaded 24866 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.testing:automated-test-case-generation >-------------
+[INFO] Building automated-test-case-generation 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ automated-test-case-generation ---
+[INFO] Deleting /Users/ruby/Downloads/automated-test-case-generation/target
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (default) @ automated-test-case-generation ---
+[INFO] argLine set to -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/baseline-quadratic.exec
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 3 source files with javac [debug target 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 9 source files with javac [debug target 11] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ automated-test-case-generation ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.testing.quadratic.QuadraticSolverTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.070 s -- in com.testing.quadratic.QuadraticSolverTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (default-cli) @ automated-test-case-generation ---
+[INFO] Loading execution data file /Users/ruby/Downloads/automated-test-case-generation/target/baseline-quadratic.exec
+[INFO] Analyzed bundle 'automated-test-case-generation' with 5 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.065 s
+[INFO] Finished at: 2026-12-13T09:54:20-05:00
+[INFO] ------------------------------------------------------------------------
+Saved:
+  CSV:  jacoco-results/baseline-quadratic/jacoco.csv
+  HTML: jacoco-results/baseline-quadratic/index.html
+  XML:  jacoco-results/baseline-quadratic/jacoco.xml
+  EXEC: jacoco-exec/baseline-quadratic.exec
+
+========================================
+Running baseline-date
+Test class: com.testing.dateconverter.DateConverterTest
+========================================
+[INFO] Scanning for projects...
+[INFO] Loaded 24866 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.testing:automated-test-case-generation >-------------
+[INFO] Building automated-test-case-generation 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ automated-test-case-generation ---
+[INFO] Deleting /Users/ruby/Downloads/automated-test-case-generation/target
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (default) @ automated-test-case-generation ---
+[INFO] argLine set to -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/baseline-date.exec
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 3 source files with javac [debug target 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 9 source files with javac [debug target 11] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ automated-test-case-generation ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.testing.dateconverter.DateConverterTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.083 s -- in com.testing.dateconverter.DateConverterTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (default-cli) @ automated-test-case-generation ---
+[INFO] Loading execution data file /Users/ruby/Downloads/automated-test-case-generation/target/baseline-date.exec
+[INFO] Analyzed bundle 'automated-test-case-generation' with 5 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.646 s
+[INFO] Finished at: 2026-12-13T09:54:27-05:00
+[INFO] ------------------------------------------------------------------------
+Saved:
+  CSV:  jacoco-results/baseline-date/jacoco.csv
+  HTML: jacoco-results/baseline-date/index.html
+  XML:  jacoco-results/baseline-date/jacoco.xml
+  EXEC: jacoco-exec/baseline-date.exec
+
+========================================
+Running ct-quadratic
+Test class: com.testing.quadratic.ct.QuadraticCombinatorialTest
+========================================
+[INFO] Scanning for projects...
+[INFO] Loaded 24866 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.testing:automated-test-case-generation >-------------
+[INFO] Building automated-test-case-generation 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ automated-test-case-generation ---
+[INFO] Deleting /Users/ruby/Downloads/automated-test-case-generation/target
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (default) @ automated-test-case-generation ---
+[INFO] argLine set to -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/ct-quadratic.exec
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 3 source files with javac [debug target 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 9 source files with javac [debug target 11] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ automated-test-case-generation ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.testing.quadratic.ct.QuadraticCombinatorialTest
+Quadratic CT generated 10 pairwise tests.
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.127 s -- in com.testing.quadratic.ct.QuadraticCombinatorialTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (default-cli) @ automated-test-case-generation ---
+[INFO] Loading execution data file /Users/ruby/Downloads/automated-test-case-generation/target/ct-quadratic.exec
+[INFO] Analyzed bundle 'automated-test-case-generation' with 5 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.718 s
+[INFO] Finished at: 2026-12-13T09:54:31-05:00
+[INFO] ------------------------------------------------------------------------
+Saved:
+  CSV:  jacoco-results/ct-quadratic/jacoco.csv
+  HTML: jacoco-results/ct-quadratic/index.html
+  XML:  jacoco-results/ct-quadratic/jacoco.xml
+  EXEC: jacoco-exec/ct-quadratic.exec
+
+========================================
+Running ct-date
+Test class: com.testing.dateconverter.ct.DateConverterCombinatorialTest
+========================================
+[INFO] Scanning for projects...
+[INFO] Loaded 24866 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.testing:automated-test-case-generation >-------------
+[INFO] Building automated-test-case-generation 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ automated-test-case-generation ---
+[INFO] Deleting /Users/ruby/Downloads/automated-test-case-generation/target
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (default) @ automated-test-case-generation ---
+[INFO] argLine set to -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/ct-date.exec
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 3 source files with javac [debug target 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 9 source files with javac [debug target 11] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ automated-test-case-generation ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.testing.dateconverter.ct.DateConverterCombinatorialTest
+Date Converter CT generated 9 pairwise tests.
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.140 s -- in com.testing.dateconverter.ct.DateConverterCombinatorialTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (default-cli) @ automated-test-case-generation ---
+[INFO] Loading execution data file /Users/ruby/Downloads/automated-test-case-generation/target/ct-date.exec
+[INFO] Analyzed bundle 'automated-test-case-generation' with 5 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.369 s
+[INFO] Finished at: 2026-12-13T09:54:39-05:00
+[INFO] ------------------------------------------------------------------------
+Saved:
+  CSV:  jacoco-results/ct-date/jacoco.csv
+  HTML: jacoco-results/ct-date/index.html
+  XML:  jacoco-results/ct-date/jacoco.xml
+  EXEC: jacoco-exec/ct-date.exec
+
+========================================
+Running cpt-quadratic
+Test class: com.testing.quadratic.cpt.QuadraticCategoryPartitionTest
+========================================
+[INFO] Scanning for projects...
+[INFO] Loaded 24866 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.testing:automated-test-case-generation >-------------
+[INFO] Building automated-test-case-generation 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ automated-test-case-generation ---
+[INFO] Deleting /Users/ruby/Downloads/automated-test-case-generation/target
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (default) @ automated-test-case-generation ---
+[INFO] argLine set to -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/cpt-quadratic.exec
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 3 source files with javac [debug target 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 9 source files with javac [debug target 11] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ automated-test-case-generation ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.testing.quadratic.cpt.QuadraticCategoryPartitionTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.123 s -- in com.testing.quadratic.cpt.QuadraticCategoryPartitionTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (default-cli) @ automated-test-case-generation ---
+[INFO] Loading execution data file /Users/ruby/Downloads/automated-test-case-generation/target/cpt-quadratic.exec
+[INFO] Analyzed bundle 'automated-test-case-generation' with 5 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.492 s
+[INFO] Finished at: 2026-12-13T09:54:47-05:00
+[INFO] ------------------------------------------------------------------------
+Saved:
+  CSV:  jacoco-results/cpt-quadratic/jacoco.csv
+  HTML: jacoco-results/cpt-quadratic/index.html
+  XML:  jacoco-results/cpt-quadratic/jacoco.xml
+  EXEC: jacoco-exec/cpt-quadratic.exec
+
+========================================
+Running cpt-date
+Test class: com.testing.dateconverter.cpt.DateConverterCategoryPartitionTest
+========================================
+[INFO] Scanning for projects...
+[INFO] Loaded 24866 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.testing:automated-test-case-generation >-------------
+[INFO] Building automated-test-case-generation 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ automated-test-case-generation ---
+[INFO] Deleting /Users/ruby/Downloads/automated-test-case-generation/target
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (default) @ automated-test-case-generation ---
+[INFO] argLine set to -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/cpt-date.exec
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 3 source files with javac [debug target 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 9 source files with javac [debug target 11] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ automated-test-case-generation ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.testing.dateconverter.cpt.DateConverterCategoryPartitionTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.126 s -- in com.testing.dateconverter.cpt.DateConverterCategoryPartitionTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (default-cli) @ automated-test-case-generation ---
+[INFO] Loading execution data file /Users/ruby/Downloads/automated-test-case-generation/target/cpt-date.exec
+[INFO] Analyzed bundle 'automated-test-case-generation' with 5 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.037 s
+[INFO] Finished at: 2026-12-13T09:54:55-05:00
+[INFO] ------------------------------------------------------------------------
+Saved:
+  CSV:  jacoco-results/cpt-date/jacoco.csv
+  HTML: jacoco-results/cpt-date/index.html
+  XML:  jacoco-results/cpt-date/jacoco.xml
+  EXEC: jacoco-exec/cpt-date.exec
+
+========================================
+Running mt-quadratic
+Test class: com.testing.quadratic.mt.QuadraticMetamorphicTest
+========================================
+[INFO] Scanning for projects...
+[INFO] Loaded 24866 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.testing:automated-test-case-generation >-------------
+[INFO] Building automated-test-case-generation 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ automated-test-case-generation ---
+[INFO] Deleting /Users/ruby/Downloads/automated-test-case-generation/target
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (default) @ automated-test-case-generation ---
+[INFO] argLine set to -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/mt-quadratic.exec
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 3 source files with javac [debug target 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 9 source files with javac [debug target 11] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ automated-test-case-generation ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.testing.quadratic.mt.QuadraticMetamorphicTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.124 s -- in com.testing.quadratic.mt.QuadraticMetamorphicTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (default-cli) @ automated-test-case-generation ---
+[INFO] Loading execution data file /Users/ruby/Downloads/automated-test-case-generation/target/mt-quadratic.exec
+[INFO] Analyzed bundle 'automated-test-case-generation' with 5 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.281 s
+[INFO] Finished at: 2026-12-13T09:55:01-05:00
+[INFO] ------------------------------------------------------------------------
+Saved:
+  CSV:  jacoco-results/mt-quadratic/jacoco.csv
+  HTML: jacoco-results/mt-quadratic/index.html
+  XML:  jacoco-results/mt-quadratic/jacoco.xml
+  EXEC: jacoco-exec/mt-quadratic.exec
+
+========================================
+Running mt-date
+Test class: com.testing.dateconverter.mt.DateConverterMetamorphicTest
+========================================
+[INFO] Scanning for projects...
+[INFO] Loaded 24866 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.testing:automated-test-case-generation >-------------
+[INFO] Building automated-test-case-generation 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ automated-test-case-generation ---
+[INFO] Deleting /Users/ruby/Downloads/automated-test-case-generation/target
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (default) @ automated-test-case-generation ---
+[INFO] argLine set to -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/mt-date.exec
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 3 source files with javac [debug target 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 9 source files with javac [debug target 11] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ automated-test-case-generation ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.testing.dateconverter.mt.DateConverterMetamorphicTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.082 s -- in com.testing.dateconverter.mt.DateConverterMetamorphicTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (default-cli) @ automated-test-case-generation ---
+[INFO] Loading execution data file /Users/ruby/Downloads/automated-test-case-generation/target/mt-date.exec
+[INFO] Analyzed bundle 'automated-test-case-generation' with 5 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.401 s
+[INFO] Finished at: 2026-12-13T09:55:06-05:00
+[INFO] ------------------------------------------------------------------------
+Saved:
+  CSV:  jacoco-results/mt-date/jacoco.csv
+  HTML: jacoco-results/mt-date/index.html
+  XML:  jacoco-results/mt-date/jacoco.xml
+  EXEC: jacoco-exec/mt-date.exec
+
+========================================
+ALL EIGHT COVERAGE RUNS COMPLETED
+========================================
+Execution data:
+total 448
+-rw-r--r--@ 1 ruby  staff    24K Dec 13 09:54 baseline-date.exec
+-rw-r--r--@ 1 ruby  staff    25K Dec 13 09:54 baseline-quadratic.exec
+-rw-r--r--@ 1 ruby  staff    24K Dec 13 09:54 cpt-date.exec
+-rw-r--r--@ 1 ruby  staff    25K Dec 13 09:54 cpt-quadratic.exec
+-rw-r--r--@ 1 ruby  staff    25K Dec 13 09:54 ct-date.exec
+-rw-r--r--@ 1 ruby  staff    25K Dec 13 09:54 ct-quadratic.exec
+-rw-r--r--@ 1 ruby  staff    24K Dec 13 09:55 mt-date.exec
+-rw-r--r--@ 1 ruby  staff    25K Dec 13 09:55 mt-quadratic.exec
+Coverage reports:
+jacoco-results/mt/jacoco.csv
+jacoco-results/mt/jacoco.xml
+jacoco-results/ct-quadratic/jacoco.csv
+jacoco-results/ct-quadratic/jacoco.xml
+jacoco-results/cpt/jacoco.csv
+jacoco-results/cpt/jacoco.xml
+jacoco-results/baseline-date/jacoco.csv
+jacoco-results/baseline-date/jacoco.xml
+jacoco-results/cpt-date/jacoco.csv
+jacoco-results/cpt-date/jacoco.xml
+jacoco-results/baseline-quadratic/jacoco.csv
+jacoco-results/baseline-quadratic/jacoco.xml
+jacoco-results/ct/jacoco.csv
+jacoco-results/ct/jacoco.xml
+jacoco-results/baseline/jacoco.csv
+jacoco-results/baseline/jacoco.xml
+jacoco-results/ct-date/jacoco.csv
+jacoco-results/ct-date/jacoco.xml
+jacoco-results/mt-date/jacoco.csv
+jacoco-results/mt-date/jacoco.xml
+jacoco-results/cpt-quadratic/jacoco.csv
+jacoco-results/cpt-quadratic/jacoco.xml
+jacoco-results/combined/jacoco.csv
+jacoco-results/combined/jacoco.xml
+jacoco-results/mt-quadratic/jacoco.csv
+jacoco-results/mt-quadratic/jacoco.xml
+PASS: All eight individual coverage reports exist.
+
+STEP 3: Running individual PIT experiments
+
+========================================
+Running PIT: baseline-quadratic
+Target classes: com.testing.quadratic.*
+Target tests: com.testing.quadratic.QuadraticSolverTest
+========================================
+[INFO] Scanning for projects...
+[INFO] Loaded 24866 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.testing:automated-test-case-generation >-------------
+[INFO] Building automated-test-case-generation 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ automated-test-case-generation ---
+[INFO] Deleting /Users/ruby/Downloads/automated-test-case-generation/target
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (default) @ automated-test-case-generation ---
+[INFO] argLine set to -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/jacoco.exec
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 3 source files with javac [debug target 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 9 source files with javac [debug target 11] to target/test-classes
+[INFO] 
+[INFO] --- pitest:1.17.3:mutationCoverage (default-cli) @ automated-test-case-generation ---
+[INFO] Root dir is : /Users/ruby/Downloads/automated-test-case-generation
+[INFO] Found plugin : Default csv report plugin
+[INFO] Found plugin : Default xml report plugin
+[INFO] Found plugin : Default html report plugin
+[INFO] Found plugin : Static initializer code detector plugin
+[INFO] Found plugin : Excluded annotations plugin
+[INFO] Found plugin : Try with resources filter
+[INFO] Found plugin : Inlined finally block filter plugin
+[INFO] Found plugin : Implicit null check filter
+[INFO] Found plugin : Method reference null check filter
+[INFO] Found plugin : For each loop filter
+[INFO] Found plugin : Enum junk filter
+[INFO] Found plugin : Record junk mutation filter
+[INFO] Found plugin : String switch filter
+[INFO] Found plugin : Assertions filter
+[INFO] Found plugin : Enum switch filter
+[INFO] Found plugin : Logging calls filter
+[INFO] Found plugin : Infinite for loop filter
+[INFO] Found plugin : Long running iterator loop filter
+[INFO] Found plugin : For loop counter filter
+[INFO] Found plugin : Kotlin junk mutations filter
+[INFO] Found plugin : Groovy junk mutations filter
+[INFO] Found plugin : Max mutations per class limit
+[INFO] Found plugin : Equals shortcut equivalent mutant filter
+[INFO] Found plugin : Trivial return vals equivalence filter
+[INFO] Found plugin : Filters mutants with line number <= 1
+[INFO] Found plugin : Division by one equivalent mutant filter
+[INFO] Found plugin : Lombok junk mutations filter
+[INFO] Found plugin : Filter mutations to defensive wrappers such as unmodifiableCollection on return or field write
+[INFO] Found plugin : Mutant export plugin
+[INFO] Found plugin : Auto add java.awt.headless=true to keep keyboard focus on Mac OS
+[INFO] Found plugin : Auto set number of threads based on machine
+[INFO] Found plugin : Automatically add -ea to launch args to enable assertions
+[INFO] Found plugin : Default build verifier
+[INFO] Found plugin : Detect missing JUnit5 plugin
+[INFO] Found plugin : Detect missing TestNG plugin
+[INFO] Found plugin : Detect missing kotlin plugin
+[INFO] Found plugin : Detect missing spring plugin
+[INFO] Found plugin : Default coverage exporter
+[INFO] Found shared classpath plugin : Default mutation engine
+[INFO] Found shared classpath plugin : JUnit 5 test framework support
+[INFO] Found shared classpath plugin : JUnit plugin
+[INFO] Found shared classpath plugin : Support for mocking frameworks using javassist
+[INFO] Found shared classpath plugin : Reset environment for javassist
+[INFO] Available mutators : EXPERIMENTAL_ARGUMENT_PROPAGATION,FALSE_RETURNS,TRUE_RETURNS,CONDITIONALS_BOUNDARY,CONSTRUCTOR_CALLS,EMPTY_RETURNS,INCREMENTS,INLINE_CONSTS,INVERT_NEGS,MATH,NEGATE_CONDITIONALS,NON_VOID_METHOD_CALLS,NULL_RETURNS,PRIMITIVE_RETURNS,REMOVE_CONDITIONALS_EQUAL_IF,REMOVE_CONDITIONALS_EQUAL_ELSE,REMOVE_CONDITIONALS_ORDER_IF,REMOVE_CONDITIONALS_ORDER_ELSE,VOID_METHOD_CALLS,EXPERIMENTAL_BIG_DECIMAL,EXPERIMENTAL_BIG_INTEGER,EXPERIMENTAL_MEMBER_VARIABLE,EXPERIMENTAL_NAKED_RECEIVER,REMOVE_INCREMENTS,EXPERIMENTAL_SWITCH
+[INFO] Adding org.pitest:pitest-junit5-plugin to SUT classpath
+[INFO] Adding org.pitest:pitest to SUT classpath
+[INFO] Auto adding org.junit.platform:junit-platform-launcher:jar:1.11.4 < central (https://repo.maven.apache.org/maven2, default, releases) to classpath.
+[INFO] Mutating from /Users/ruby/Downloads/automated-test-case-generation/target/classes
+[INFO] Replacing properties in argLine -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/jacoco.exec
+9:55:10 a.m. PIT >> INFO : Verbose logging is disabled. If you encounter a problem, please enable it before reporting an issue.
+9:55:11 a.m. PIT >> INFO : Created 3 mutation test units in pre scan
+9:55:11 a.m. PIT >> INFO : Sending 1 test classes to minion
+9:55:11 a.m. PIT >> INFO : Sent tests to minion
+/-\|/-\|/9:55:11 a.m. PIT >> INFO : Calculated coverage in 0 seconds.
+9:55:11 a.m. PIT >> INFO : Created 2 mutation test units
+/-9:55:16 a.m. PIT >> INFO : Completed in 5 seconds
+================================================================================
+- Mutators
+================================================================================
+> org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+>> Generated 1 Killed 1 (100%)
+> KILLED 1 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+>> Generated 4 Killed 4 (100%)
+> KILLED 4 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.InvertNegsMutator
+>> Generated 7 Killed 7 (100%)
+> KILLED 7 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+>> Generated 7 Killed 7 (100%)
+> KILLED 7 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.MathMutator
+>> Generated 17 Killed 11 (65%)
+> KILLED 11 SURVIVED 6 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator
+>> Generated 8 Killed 8 (100%)
+> KILLED 8 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+================================================================================
+- Timings
+================================================================================
+> pre-scan for mutations : < 1 second
+> scan classpath : < 1 second
+> coverage and dependency analysis : < 1 second
+> build mutation tests : < 1 second
+> run mutation analysis : 4 seconds
+--------------------------------------------------------------------------------
+> Total  : 5 seconds
+--------------------------------------------------------------------------------
+================================================================================
+- Statistics
+================================================================================
+>> Line Coverage (for mutated classes only): 37/37 (100%)
+>> Generated 44 mutations Killed 38 (86%)
+>> Mutations with no coverage 0. Test strength 86%
+>> Ran 54 tests (1.23 tests per mutation)
+Enhanced functionality available at https://www.arcmutate.com/
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  8.502 s
+[INFO] Finished at: 2026-12-13T09:55:16-05:00
+[INFO] ------------------------------------------------------------------------
+Saved PIT report: mutation-results/baseline-quadratic/
+
+========================================
+Running PIT: ct-quadratic
+Target classes: com.testing.quadratic.*
+Target tests: com.testing.quadratic.ct.QuadraticCombinatorialTest
+========================================
+[INFO] Scanning for projects...
+[INFO] Loaded 24866 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.testing:automated-test-case-generation >-------------
+[INFO] Building automated-test-case-generation 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ automated-test-case-generation ---
+[INFO] Deleting /Users/ruby/Downloads/automated-test-case-generation/target
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (default) @ automated-test-case-generation ---
+[INFO] argLine set to -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/jacoco.exec
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 3 source files with javac [debug target 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 9 source files with javac [debug target 11] to target/test-classes
+[INFO] 
+[INFO] --- pitest:1.17.3:mutationCoverage (default-cli) @ automated-test-case-generation ---
+[INFO] Root dir is : /Users/ruby/Downloads/automated-test-case-generation
+[INFO] Found plugin : Default csv report plugin
+[INFO] Found plugin : Default xml report plugin
+[INFO] Found plugin : Default html report plugin
+[INFO] Found plugin : Static initializer code detector plugin
+[INFO] Found plugin : Excluded annotations plugin
+[INFO] Found plugin : Try with resources filter
+[INFO] Found plugin : Inlined finally block filter plugin
+[INFO] Found plugin : Implicit null check filter
+[INFO] Found plugin : Method reference null check filter
+[INFO] Found plugin : For each loop filter
+[INFO] Found plugin : Enum junk filter
+[INFO] Found plugin : Record junk mutation filter
+[INFO] Found plugin : String switch filter
+[INFO] Found plugin : Assertions filter
+[INFO] Found plugin : Enum switch filter
+[INFO] Found plugin : Logging calls filter
+[INFO] Found plugin : Infinite for loop filter
+[INFO] Found plugin : Long running iterator loop filter
+[INFO] Found plugin : For loop counter filter
+[INFO] Found plugin : Kotlin junk mutations filter
+[INFO] Found plugin : Groovy junk mutations filter
+[INFO] Found plugin : Max mutations per class limit
+[INFO] Found plugin : Equals shortcut equivalent mutant filter
+[INFO] Found plugin : Trivial return vals equivalence filter
+[INFO] Found plugin : Filters mutants with line number <= 1
+[INFO] Found plugin : Division by one equivalent mutant filter
+[INFO] Found plugin : Lombok junk mutations filter
+[INFO] Found plugin : Filter mutations to defensive wrappers such as unmodifiableCollection on return or field write
+[INFO] Found plugin : Mutant export plugin
+[INFO] Found plugin : Auto add java.awt.headless=true to keep keyboard focus on Mac OS
+[INFO] Found plugin : Auto set number of threads based on machine
+[INFO] Found plugin : Automatically add -ea to launch args to enable assertions
+[INFO] Found plugin : Default build verifier
+[INFO] Found plugin : Detect missing JUnit5 plugin
+[INFO] Found plugin : Detect missing TestNG plugin
+[INFO] Found plugin : Detect missing kotlin plugin
+[INFO] Found plugin : Detect missing spring plugin
+[INFO] Found plugin : Default coverage exporter
+[INFO] Found shared classpath plugin : Default mutation engine
+[INFO] Found shared classpath plugin : JUnit 5 test framework support
+[INFO] Found shared classpath plugin : JUnit plugin
+[INFO] Found shared classpath plugin : Support for mocking frameworks using javassist
+[INFO] Found shared classpath plugin : Reset environment for javassist
+[INFO] Available mutators : EXPERIMENTAL_ARGUMENT_PROPAGATION,FALSE_RETURNS,TRUE_RETURNS,CONDITIONALS_BOUNDARY,CONSTRUCTOR_CALLS,EMPTY_RETURNS,INCREMENTS,INLINE_CONSTS,INVERT_NEGS,MATH,NEGATE_CONDITIONALS,NON_VOID_METHOD_CALLS,NULL_RETURNS,PRIMITIVE_RETURNS,REMOVE_CONDITIONALS_EQUAL_IF,REMOVE_CONDITIONALS_EQUAL_ELSE,REMOVE_CONDITIONALS_ORDER_IF,REMOVE_CONDITIONALS_ORDER_ELSE,VOID_METHOD_CALLS,EXPERIMENTAL_BIG_DECIMAL,EXPERIMENTAL_BIG_INTEGER,EXPERIMENTAL_MEMBER_VARIABLE,EXPERIMENTAL_NAKED_RECEIVER,REMOVE_INCREMENTS,EXPERIMENTAL_SWITCH
+[INFO] Adding org.pitest:pitest-junit5-plugin to SUT classpath
+[INFO] Adding org.pitest:pitest to SUT classpath
+[INFO] Auto adding org.junit.platform:junit-platform-launcher:jar:1.11.4 < central (https://repo.maven.apache.org/maven2, default, releases) to classpath.
+[INFO] Mutating from /Users/ruby/Downloads/automated-test-case-generation/target/classes
+[INFO] Replacing properties in argLine -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/jacoco.exec
+9:55:22 a.m. PIT >> INFO : Verbose logging is disabled. If you encounter a problem, please enable it before reporting an issue.
+9:55:22 a.m. PIT >> INFO : Created 3 mutation test units in pre scan
+9:55:23 a.m. PIT >> INFO : Sending 1 test classes to minion
+9:55:23 a.m. PIT >> INFO : Sent tests to minion
+/-\|/-\|/-\9:55:23 a.m. PIT >> INFO : Calculated coverage in 1 seconds.
+9:55:23 a.m. PIT >> INFO : Created 2 mutation test units
+/-9:55:29 a.m. PIT >> INFO : Completed in 6 seconds
+================================================================================
+- Mutators
+================================================================================
+> org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+>> Generated 1 Killed 1 (100%)
+> KILLED 1 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+>> Generated 4 Killed 4 (100%)
+> KILLED 4 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.InvertNegsMutator
+>> Generated 7 Killed 4 (57%)
+> KILLED 4 SURVIVED 3 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+>> Generated 7 Killed 6 (86%)
+> KILLED 6 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 1 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.MathMutator
+>> Generated 17 Killed 5 (29%)
+> KILLED 5 SURVIVED 12 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator
+>> Generated 8 Killed 8 (100%)
+> KILLED 8 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+================================================================================
+- Timings
+================================================================================
+> pre-scan for mutations : < 1 second
+> scan classpath : < 1 second
+> coverage and dependency analysis : 1 seconds
+> build mutation tests : < 1 second
+> run mutation analysis : 5 seconds
+--------------------------------------------------------------------------------
+> Total  : 6 seconds
+--------------------------------------------------------------------------------
+================================================================================
+- Statistics
+================================================================================
+>> Line Coverage (for mutated classes only): 35/37 (95%)
+>> Generated 44 mutations Killed 28 (64%)
+>> Mutations with no coverage 1. Test strength 65%
+>> Ran 81 tests (1.84 tests per mutation)
+Enhanced functionality available at https://www.arcmutate.com/
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  11.249 s
+[INFO] Finished at: 2026-12-13T09:55:29-05:00
+[INFO] ------------------------------------------------------------------------
+Saved PIT report: mutation-results/ct-quadratic/
+
+========================================
+Running PIT: cpt-quadratic
+Target classes: com.testing.quadratic.*
+Target tests: com.testing.quadratic.cpt.QuadraticCategoryPartitionTest
+========================================
+[INFO] Scanning for projects...
+[INFO] Loaded 24866 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.testing:automated-test-case-generation >-------------
+[INFO] Building automated-test-case-generation 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ automated-test-case-generation ---
+[INFO] Deleting /Users/ruby/Downloads/automated-test-case-generation/target
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (default) @ automated-test-case-generation ---
+[INFO] argLine set to -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/jacoco.exec
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 3 source files with javac [debug target 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 9 source files with javac [debug target 11] to target/test-classes
+[INFO] 
+[INFO] --- pitest:1.17.3:mutationCoverage (default-cli) @ automated-test-case-generation ---
+[INFO] Root dir is : /Users/ruby/Downloads/automated-test-case-generation
+[INFO] Found plugin : Default csv report plugin
+[INFO] Found plugin : Default xml report plugin
+[INFO] Found plugin : Default html report plugin
+[INFO] Found plugin : Static initializer code detector plugin
+[INFO] Found plugin : Excluded annotations plugin
+[INFO] Found plugin : Try with resources filter
+[INFO] Found plugin : Inlined finally block filter plugin
+[INFO] Found plugin : Implicit null check filter
+[INFO] Found plugin : Method reference null check filter
+[INFO] Found plugin : For each loop filter
+[INFO] Found plugin : Enum junk filter
+[INFO] Found plugin : Record junk mutation filter
+[INFO] Found plugin : String switch filter
+[INFO] Found plugin : Assertions filter
+[INFO] Found plugin : Enum switch filter
+[INFO] Found plugin : Logging calls filter
+[INFO] Found plugin : Infinite for loop filter
+[INFO] Found plugin : Long running iterator loop filter
+[INFO] Found plugin : For loop counter filter
+[INFO] Found plugin : Kotlin junk mutations filter
+[INFO] Found plugin : Groovy junk mutations filter
+[INFO] Found plugin : Max mutations per class limit
+[INFO] Found plugin : Equals shortcut equivalent mutant filter
+[INFO] Found plugin : Trivial return vals equivalence filter
+[INFO] Found plugin : Filters mutants with line number <= 1
+[INFO] Found plugin : Division by one equivalent mutant filter
+[INFO] Found plugin : Lombok junk mutations filter
+[INFO] Found plugin : Filter mutations to defensive wrappers such as unmodifiableCollection on return or field write
+[INFO] Found plugin : Mutant export plugin
+[INFO] Found plugin : Auto add java.awt.headless=true to keep keyboard focus on Mac OS
+[INFO] Found plugin : Auto set number of threads based on machine
+[INFO] Found plugin : Automatically add -ea to launch args to enable assertions
+[INFO] Found plugin : Default build verifier
+[INFO] Found plugin : Detect missing JUnit5 plugin
+[INFO] Found plugin : Detect missing TestNG plugin
+[INFO] Found plugin : Detect missing kotlin plugin
+[INFO] Found plugin : Detect missing spring plugin
+[INFO] Found plugin : Default coverage exporter
+[INFO] Found shared classpath plugin : Default mutation engine
+[INFO] Found shared classpath plugin : JUnit 5 test framework support
+[INFO] Found shared classpath plugin : JUnit plugin
+[INFO] Found shared classpath plugin : Support for mocking frameworks using javassist
+[INFO] Found shared classpath plugin : Reset environment for javassist
+[INFO] Available mutators : EXPERIMENTAL_ARGUMENT_PROPAGATION,FALSE_RETURNS,TRUE_RETURNS,CONDITIONALS_BOUNDARY,CONSTRUCTOR_CALLS,EMPTY_RETURNS,INCREMENTS,INLINE_CONSTS,INVERT_NEGS,MATH,NEGATE_CONDITIONALS,NON_VOID_METHOD_CALLS,NULL_RETURNS,PRIMITIVE_RETURNS,REMOVE_CONDITIONALS_EQUAL_IF,REMOVE_CONDITIONALS_EQUAL_ELSE,REMOVE_CONDITIONALS_ORDER_IF,REMOVE_CONDITIONALS_ORDER_ELSE,VOID_METHOD_CALLS,EXPERIMENTAL_BIG_DECIMAL,EXPERIMENTAL_BIG_INTEGER,EXPERIMENTAL_MEMBER_VARIABLE,EXPERIMENTAL_NAKED_RECEIVER,REMOVE_INCREMENTS,EXPERIMENTAL_SWITCH
+[INFO] Adding org.pitest:pitest-junit5-plugin to SUT classpath
+[INFO] Adding org.pitest:pitest to SUT classpath
+[INFO] Auto adding org.junit.platform:junit-platform-launcher:jar:1.11.4 < central (https://repo.maven.apache.org/maven2, default, releases) to classpath.
+[INFO] Mutating from /Users/ruby/Downloads/automated-test-case-generation/target/classes
+[INFO] Replacing properties in argLine -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/jacoco.exec
+9:55:34 a.m. PIT >> INFO : Verbose logging is disabled. If you encounter a problem, please enable it before reporting an issue.
+9:55:34 a.m. PIT >> INFO : Created 3 mutation test units in pre scan
+9:55:34 a.m. PIT >> INFO : Sending 1 test classes to minion
+9:55:34 a.m. PIT >> INFO : Sent tests to minion
+/-\|/-\|/-\9:55:34 a.m. PIT >> INFO : Calculated coverage in 0 seconds.
+9:55:34 a.m. PIT >> INFO : Created 2 mutation test units
+/-9:55:39 a.m. PIT >> INFO : Completed in 5 seconds
+================================================================================
+- Mutators
+================================================================================
+> org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+>> Generated 1 Killed 1 (100%)
+> KILLED 1 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+>> Generated 4 Killed 2 (50%)
+> KILLED 2 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 2 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.InvertNegsMutator
+>> Generated 7 Killed 4 (57%)
+> KILLED 4 SURVIVED 3 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+>> Generated 7 Killed 7 (100%)
+> KILLED 7 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.MathMutator
+>> Generated 17 Killed 9 (53%)
+> KILLED 9 SURVIVED 8 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator
+>> Generated 8 Killed 8 (100%)
+> KILLED 8 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+================================================================================
+- Timings
+================================================================================
+> pre-scan for mutations : < 1 second
+> scan classpath : < 1 second
+> coverage and dependency analysis : < 1 second
+> build mutation tests : < 1 second
+> run mutation analysis : 4 seconds
+--------------------------------------------------------------------------------
+> Total  : 5 seconds
+--------------------------------------------------------------------------------
+================================================================================
+- Statistics
+================================================================================
+>> Line Coverage (for mutated classes only): 35/37 (95%)
+>> Generated 44 mutations Killed 31 (70%)
+>> Mutations with no coverage 2. Test strength 74%
+>> Ran 60 tests (1.36 tests per mutation)
+Enhanced functionality available at https://www.arcmutate.com/
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  9.110 s
+[INFO] Finished at: 2026-12-13T09:55:39-05:00
+[INFO] ------------------------------------------------------------------------
+Saved PIT report: mutation-results/cpt-quadratic/
+
+========================================
+Running PIT: mt-quadratic
+Target classes: com.testing.quadratic.*
+Target tests: com.testing.quadratic.mt.QuadraticMetamorphicTest
+========================================
+[INFO] Scanning for projects...
+[INFO] Loaded 24866 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.testing:automated-test-case-generation >-------------
+[INFO] Building automated-test-case-generation 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ automated-test-case-generation ---
+[INFO] Deleting /Users/ruby/Downloads/automated-test-case-generation/target
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (default) @ automated-test-case-generation ---
+[INFO] argLine set to -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/jacoco.exec
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 3 source files with javac [debug target 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 9 source files with javac [debug target 11] to target/test-classes
+[INFO] 
+[INFO] --- pitest:1.17.3:mutationCoverage (default-cli) @ automated-test-case-generation ---
+[INFO] Root dir is : /Users/ruby/Downloads/automated-test-case-generation
+[INFO] Found plugin : Default csv report plugin
+[INFO] Found plugin : Default xml report plugin
+[INFO] Found plugin : Default html report plugin
+[INFO] Found plugin : Static initializer code detector plugin
+[INFO] Found plugin : Excluded annotations plugin
+[INFO] Found plugin : Try with resources filter
+[INFO] Found plugin : Inlined finally block filter plugin
+[INFO] Found plugin : Implicit null check filter
+[INFO] Found plugin : Method reference null check filter
+[INFO] Found plugin : For each loop filter
+[INFO] Found plugin : Enum junk filter
+[INFO] Found plugin : Record junk mutation filter
+[INFO] Found plugin : String switch filter
+[INFO] Found plugin : Assertions filter
+[INFO] Found plugin : Enum switch filter
+[INFO] Found plugin : Logging calls filter
+[INFO] Found plugin : Infinite for loop filter
+[INFO] Found plugin : Long running iterator loop filter
+[INFO] Found plugin : For loop counter filter
+[INFO] Found plugin : Kotlin junk mutations filter
+[INFO] Found plugin : Groovy junk mutations filter
+[INFO] Found plugin : Max mutations per class limit
+[INFO] Found plugin : Equals shortcut equivalent mutant filter
+[INFO] Found plugin : Trivial return vals equivalence filter
+[INFO] Found plugin : Filters mutants with line number <= 1
+[INFO] Found plugin : Division by one equivalent mutant filter
+[INFO] Found plugin : Lombok junk mutations filter
+[INFO] Found plugin : Filter mutations to defensive wrappers such as unmodifiableCollection on return or field write
+[INFO] Found plugin : Mutant export plugin
+[INFO] Found plugin : Auto add java.awt.headless=true to keep keyboard focus on Mac OS
+[INFO] Found plugin : Auto set number of threads based on machine
+[INFO] Found plugin : Automatically add -ea to launch args to enable assertions
+[INFO] Found plugin : Default build verifier
+[INFO] Found plugin : Detect missing JUnit5 plugin
+[INFO] Found plugin : Detect missing TestNG plugin
+[INFO] Found plugin : Detect missing kotlin plugin
+[INFO] Found plugin : Detect missing spring plugin
+[INFO] Found plugin : Default coverage exporter
+[INFO] Found shared classpath plugin : Default mutation engine
+[INFO] Found shared classpath plugin : JUnit 5 test framework support
+[INFO] Found shared classpath plugin : JUnit plugin
+[INFO] Found shared classpath plugin : Support for mocking frameworks using javassist
+[INFO] Found shared classpath plugin : Reset environment for javassist
+[INFO] Available mutators : EXPERIMENTAL_ARGUMENT_PROPAGATION,FALSE_RETURNS,TRUE_RETURNS,CONDITIONALS_BOUNDARY,CONSTRUCTOR_CALLS,EMPTY_RETURNS,INCREMENTS,INLINE_CONSTS,INVERT_NEGS,MATH,NEGATE_CONDITIONALS,NON_VOID_METHOD_CALLS,NULL_RETURNS,PRIMITIVE_RETURNS,REMOVE_CONDITIONALS_EQUAL_IF,REMOVE_CONDITIONALS_EQUAL_ELSE,REMOVE_CONDITIONALS_ORDER_IF,REMOVE_CONDITIONALS_ORDER_ELSE,VOID_METHOD_CALLS,EXPERIMENTAL_BIG_DECIMAL,EXPERIMENTAL_BIG_INTEGER,EXPERIMENTAL_MEMBER_VARIABLE,EXPERIMENTAL_NAKED_RECEIVER,REMOVE_INCREMENTS,EXPERIMENTAL_SWITCH
+[INFO] Adding org.pitest:pitest-junit5-plugin to SUT classpath
+[INFO] Adding org.pitest:pitest to SUT classpath
+[INFO] Auto adding org.junit.platform:junit-platform-launcher:jar:1.11.4 < central (https://repo.maven.apache.org/maven2, default, releases) to classpath.
+[INFO] Mutating from /Users/ruby/Downloads/automated-test-case-generation/target/classes
+[INFO] Replacing properties in argLine -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/jacoco.exec
+9:55:43 a.m. PIT >> INFO : Verbose logging is disabled. If you encounter a problem, please enable it before reporting an issue.
+9:55:43 a.m. PIT >> INFO : Created 3 mutation test units in pre scan
+9:55:44 a.m. PIT >> INFO : Sending 1 test classes to minion
+9:55:44 a.m. PIT >> INFO : Sent tests to minion
+/-\9:55:44 a.m. PIT >> INFO : Calculated coverage in 1 seconds.
+9:55:44 a.m. PIT >> INFO : Created 2 mutation test units
+/-9:55:47 a.m. PIT >> INFO : Completed in 4 seconds
+================================================================================
+- Mutators
+================================================================================
+> org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+>> Generated 1 Killed 0 (0%)
+> KILLED 0 SURVIVED 1 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+>> Generated 4 Killed 2 (50%)
+> KILLED 2 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 2 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.InvertNegsMutator
+>> Generated 7 Killed 2 (29%)
+> KILLED 2 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 5 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+>> Generated 7 Killed 1 (14%)
+> KILLED 1 SURVIVED 1 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 5 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.MathMutator
+>> Generated 17 Killed 7 (41%)
+> KILLED 7 SURVIVED 3 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 7 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator
+>> Generated 8 Killed 4 (50%)
+> KILLED 4 SURVIVED 1 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 3 
+--------------------------------------------------------------------------------
+================================================================================
+- Timings
+================================================================================
+> pre-scan for mutations : < 1 second
+> scan classpath : < 1 second
+> coverage and dependency analysis : 1 seconds
+> build mutation tests : < 1 second
+> run mutation analysis : 2 seconds
+--------------------------------------------------------------------------------
+> Total  : 4 seconds
+--------------------------------------------------------------------------------
+================================================================================
+- Statistics
+================================================================================
+>> Line Coverage (for mutated classes only): 21/37 (57%)
+>> Generated 44 mutations Killed 16 (36%)
+>> Mutations with no coverage 22. Test strength 73%
+>> Ran 40 tests (0.91 tests per mutation)
+Enhanced functionality available at https://www.arcmutate.com/
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  7.338 s
+[INFO] Finished at: 2026-12-13T09:55:47-05:00
+[INFO] ------------------------------------------------------------------------
+Saved PIT report: mutation-results/mt-quadratic/
+
+========================================
+Running PIT: baseline-date
+Target classes: com.testing.dateconverter.*
+Target tests: com.testing.dateconverter.DateConverterTest
+========================================
+[INFO] Scanning for projects...
+[INFO] Loaded 24866 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.testing:automated-test-case-generation >-------------
+[INFO] Building automated-test-case-generation 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ automated-test-case-generation ---
+[INFO] Deleting /Users/ruby/Downloads/automated-test-case-generation/target
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (default) @ automated-test-case-generation ---
+[INFO] argLine set to -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/jacoco.exec
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 3 source files with javac [debug target 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 9 source files with javac [debug target 11] to target/test-classes
+[INFO] 
+[INFO] --- pitest:1.17.3:mutationCoverage (default-cli) @ automated-test-case-generation ---
+[INFO] Root dir is : /Users/ruby/Downloads/automated-test-case-generation
+[INFO] Found plugin : Default csv report plugin
+[INFO] Found plugin : Default xml report plugin
+[INFO] Found plugin : Default html report plugin
+[INFO] Found plugin : Static initializer code detector plugin
+[INFO] Found plugin : Excluded annotations plugin
+[INFO] Found plugin : Try with resources filter
+[INFO] Found plugin : Inlined finally block filter plugin
+[INFO] Found plugin : Implicit null check filter
+[INFO] Found plugin : Method reference null check filter
+[INFO] Found plugin : For each loop filter
+[INFO] Found plugin : Enum junk filter
+[INFO] Found plugin : Record junk mutation filter
+[INFO] Found plugin : String switch filter
+[INFO] Found plugin : Assertions filter
+[INFO] Found plugin : Enum switch filter
+[INFO] Found plugin : Logging calls filter
+[INFO] Found plugin : Infinite for loop filter
+[INFO] Found plugin : Long running iterator loop filter
+[INFO] Found plugin : For loop counter filter
+[INFO] Found plugin : Kotlin junk mutations filter
+[INFO] Found plugin : Groovy junk mutations filter
+[INFO] Found plugin : Max mutations per class limit
+[INFO] Found plugin : Equals shortcut equivalent mutant filter
+[INFO] Found plugin : Trivial return vals equivalence filter
+[INFO] Found plugin : Filters mutants with line number <= 1
+[INFO] Found plugin : Division by one equivalent mutant filter
+[INFO] Found plugin : Lombok junk mutations filter
+[INFO] Found plugin : Filter mutations to defensive wrappers such as unmodifiableCollection on return or field write
+[INFO] Found plugin : Mutant export plugin
+[INFO] Found plugin : Auto add java.awt.headless=true to keep keyboard focus on Mac OS
+[INFO] Found plugin : Auto set number of threads based on machine
+[INFO] Found plugin : Automatically add -ea to launch args to enable assertions
+[INFO] Found plugin : Default build verifier
+[INFO] Found plugin : Detect missing JUnit5 plugin
+[INFO] Found plugin : Detect missing TestNG plugin
+[INFO] Found plugin : Detect missing kotlin plugin
+[INFO] Found plugin : Detect missing spring plugin
+[INFO] Found plugin : Default coverage exporter
+[INFO] Found shared classpath plugin : Default mutation engine
+[INFO] Found shared classpath plugin : JUnit 5 test framework support
+[INFO] Found shared classpath plugin : JUnit plugin
+[INFO] Found shared classpath plugin : Support for mocking frameworks using javassist
+[INFO] Found shared classpath plugin : Reset environment for javassist
+[INFO] Available mutators : EXPERIMENTAL_ARGUMENT_PROPAGATION,FALSE_RETURNS,TRUE_RETURNS,CONDITIONALS_BOUNDARY,CONSTRUCTOR_CALLS,EMPTY_RETURNS,INCREMENTS,INLINE_CONSTS,INVERT_NEGS,MATH,NEGATE_CONDITIONALS,NON_VOID_METHOD_CALLS,NULL_RETURNS,PRIMITIVE_RETURNS,REMOVE_CONDITIONALS_EQUAL_IF,REMOVE_CONDITIONALS_EQUAL_ELSE,REMOVE_CONDITIONALS_ORDER_IF,REMOVE_CONDITIONALS_ORDER_ELSE,VOID_METHOD_CALLS,EXPERIMENTAL_BIG_DECIMAL,EXPERIMENTAL_BIG_INTEGER,EXPERIMENTAL_MEMBER_VARIABLE,EXPERIMENTAL_NAKED_RECEIVER,REMOVE_INCREMENTS,EXPERIMENTAL_SWITCH
+[INFO] Adding org.pitest:pitest-junit5-plugin to SUT classpath
+[INFO] Adding org.pitest:pitest to SUT classpath
+[INFO] Auto adding org.junit.platform:junit-platform-launcher:jar:1.11.4 < central (https://repo.maven.apache.org/maven2, default, releases) to classpath.
+[INFO] Mutating from /Users/ruby/Downloads/automated-test-case-generation/target/classes
+[INFO] Replacing properties in argLine -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/jacoco.exec
+9:55:54 a.m. PIT >> INFO : Verbose logging is disabled. If you encounter a problem, please enable it before reporting an issue.
+9:55:54 a.m. PIT >> INFO : Created 1 mutation test units in pre scan
+9:55:54 a.m. PIT >> INFO : Sending 1 test classes to minion
+9:55:54 a.m. PIT >> INFO : Sent tests to minion
+/-\|/-\|/-9:55:55 a.m. PIT >> INFO : Calculated coverage in 1 seconds.
+9:55:55 a.m. PIT >> INFO : Created 1 mutation test units
+/9:55:56 a.m. PIT >> INFO : Completed in 2 seconds
+================================================================================
+- Mutators
+================================================================================
+> org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+>> Generated 1 Killed 1 (100%)
+> KILLED 1 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator
+>> Generated 3 Killed 3 (100%)
+> KILLED 3 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+================================================================================
+- Timings
+================================================================================
+> pre-scan for mutations : < 1 second
+> scan classpath : < 1 second
+> coverage and dependency analysis : 1 seconds
+> build mutation tests : < 1 second
+> run mutation analysis : 1 seconds
+--------------------------------------------------------------------------------
+> Total  : 2 seconds
+--------------------------------------------------------------------------------
+================================================================================
+- Statistics
+================================================================================
+>> Line Coverage (for mutated classes only): 15/15 (100%)
+>> Generated 4 mutations Killed 4 (100%)
+>> Mutations with no coverage 0. Test strength 100%
+>> Ran 10 tests (2.5 tests per mutation)
+Enhanced functionality available at https://www.arcmutate.com/
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  7.286 s
+[INFO] Finished at: 2026-12-13T09:55:56-05:00
+[INFO] ------------------------------------------------------------------------
+Saved PIT report: mutation-results/baseline-date/
+
+========================================
+Running PIT: ct-date
+Target classes: com.testing.dateconverter.*
+Target tests: com.testing.dateconverter.ct.DateConverterCombinatorialTest
+========================================
+[INFO] Scanning for projects...
+[INFO] Loaded 24866 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.testing:automated-test-case-generation >-------------
+[INFO] Building automated-test-case-generation 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ automated-test-case-generation ---
+[INFO] Deleting /Users/ruby/Downloads/automated-test-case-generation/target
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (default) @ automated-test-case-generation ---
+[INFO] argLine set to -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/jacoco.exec
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 3 source files with javac [debug target 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 9 source files with javac [debug target 11] to target/test-classes
+[INFO] 
+[INFO] --- pitest:1.17.3:mutationCoverage (default-cli) @ automated-test-case-generation ---
+[INFO] Root dir is : /Users/ruby/Downloads/automated-test-case-generation
+[INFO] Found plugin : Default csv report plugin
+[INFO] Found plugin : Default xml report plugin
+[INFO] Found plugin : Default html report plugin
+[INFO] Found plugin : Static initializer code detector plugin
+[INFO] Found plugin : Excluded annotations plugin
+[INFO] Found plugin : Try with resources filter
+[INFO] Found plugin : Inlined finally block filter plugin
+[INFO] Found plugin : Implicit null check filter
+[INFO] Found plugin : Method reference null check filter
+[INFO] Found plugin : For each loop filter
+[INFO] Found plugin : Enum junk filter
+[INFO] Found plugin : Record junk mutation filter
+[INFO] Found plugin : String switch filter
+[INFO] Found plugin : Assertions filter
+[INFO] Found plugin : Enum switch filter
+[INFO] Found plugin : Logging calls filter
+[INFO] Found plugin : Infinite for loop filter
+[INFO] Found plugin : Long running iterator loop filter
+[INFO] Found plugin : For loop counter filter
+[INFO] Found plugin : Kotlin junk mutations filter
+[INFO] Found plugin : Groovy junk mutations filter
+[INFO] Found plugin : Max mutations per class limit
+[INFO] Found plugin : Equals shortcut equivalent mutant filter
+[INFO] Found plugin : Trivial return vals equivalence filter
+[INFO] Found plugin : Filters mutants with line number <= 1
+[INFO] Found plugin : Division by one equivalent mutant filter
+[INFO] Found plugin : Lombok junk mutations filter
+[INFO] Found plugin : Filter mutations to defensive wrappers such as unmodifiableCollection on return or field write
+[INFO] Found plugin : Mutant export plugin
+[INFO] Found plugin : Auto add java.awt.headless=true to keep keyboard focus on Mac OS
+[INFO] Found plugin : Auto set number of threads based on machine
+[INFO] Found plugin : Automatically add -ea to launch args to enable assertions
+[INFO] Found plugin : Default build verifier
+[INFO] Found plugin : Detect missing JUnit5 plugin
+[INFO] Found plugin : Detect missing TestNG plugin
+[INFO] Found plugin : Detect missing kotlin plugin
+[INFO] Found plugin : Detect missing spring plugin
+[INFO] Found plugin : Default coverage exporter
+[INFO] Found shared classpath plugin : Default mutation engine
+[INFO] Found shared classpath plugin : JUnit 5 test framework support
+[INFO] Found shared classpath plugin : JUnit plugin
+[INFO] Found shared classpath plugin : Support for mocking frameworks using javassist
+[INFO] Found shared classpath plugin : Reset environment for javassist
+[INFO] Available mutators : EXPERIMENTAL_ARGUMENT_PROPAGATION,FALSE_RETURNS,TRUE_RETURNS,CONDITIONALS_BOUNDARY,CONSTRUCTOR_CALLS,EMPTY_RETURNS,INCREMENTS,INLINE_CONSTS,INVERT_NEGS,MATH,NEGATE_CONDITIONALS,NON_VOID_METHOD_CALLS,NULL_RETURNS,PRIMITIVE_RETURNS,REMOVE_CONDITIONALS_EQUAL_IF,REMOVE_CONDITIONALS_EQUAL_ELSE,REMOVE_CONDITIONALS_ORDER_IF,REMOVE_CONDITIONALS_ORDER_ELSE,VOID_METHOD_CALLS,EXPERIMENTAL_BIG_DECIMAL,EXPERIMENTAL_BIG_INTEGER,EXPERIMENTAL_MEMBER_VARIABLE,EXPERIMENTAL_NAKED_RECEIVER,REMOVE_INCREMENTS,EXPERIMENTAL_SWITCH
+[INFO] Adding org.pitest:pitest-junit5-plugin to SUT classpath
+[INFO] Adding org.pitest:pitest to SUT classpath
+[INFO] Auto adding org.junit.platform:junit-platform-launcher:jar:1.11.4 < central (https://repo.maven.apache.org/maven2, default, releases) to classpath.
+[INFO] Mutating from /Users/ruby/Downloads/automated-test-case-generation/target/classes
+[INFO] Replacing properties in argLine -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/jacoco.exec
+9:56:01 a.m. PIT >> INFO : Verbose logging is disabled. If you encounter a problem, please enable it before reporting an issue.
+9:56:02 a.m. PIT >> INFO : Created 1 mutation test units in pre scan
+9:56:02 a.m. PIT >> INFO : Sending 1 test classes to minion
+9:56:02 a.m. PIT >> INFO : Sent tests to minion
+/-\|/-\|/9:56:03 a.m. PIT >> INFO : Calculated coverage in 1 seconds.
+9:56:03 a.m. PIT >> INFO : Created 1 mutation test units
+/9:56:04 a.m. PIT >> INFO : Completed in 2 seconds
+================================================================================
+- Mutators
+================================================================================
+> org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+>> Generated 1 Killed 1 (100%)
+> KILLED 1 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator
+>> Generated 3 Killed 3 (100%)
+> KILLED 3 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+================================================================================
+- Timings
+================================================================================
+> pre-scan for mutations : < 1 second
+> scan classpath : < 1 second
+> coverage and dependency analysis : 1 seconds
+> build mutation tests : < 1 second
+> run mutation analysis : < 1 second
+--------------------------------------------------------------------------------
+> Total  : 2 seconds
+--------------------------------------------------------------------------------
+================================================================================
+- Statistics
+================================================================================
+>> Line Coverage (for mutated classes only): 13/15 (87%)
+>> Generated 4 mutations Killed 4 (100%)
+>> Mutations with no coverage 0. Test strength 100%
+>> Ran 4 tests (1 tests per mutation)
+Enhanced functionality available at https://www.arcmutate.com/
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.457 s
+[INFO] Finished at: 2026-12-13T09:56:04-05:00
+[INFO] ------------------------------------------------------------------------
+Saved PIT report: mutation-results/ct-date/
+
+========================================
+Running PIT: cpt-date
+Target classes: com.testing.dateconverter.*
+Target tests: com.testing.dateconverter.cpt.DateConverterCategoryPartitionTest
+========================================
+[INFO] Scanning for projects...
+[INFO] Loaded 24866 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.testing:automated-test-case-generation >-------------
+[INFO] Building automated-test-case-generation 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ automated-test-case-generation ---
+[INFO] Deleting /Users/ruby/Downloads/automated-test-case-generation/target
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (default) @ automated-test-case-generation ---
+[INFO] argLine set to -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/jacoco.exec
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 3 source files with javac [debug target 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 9 source files with javac [debug target 11] to target/test-classes
+[INFO] 
+[INFO] --- pitest:1.17.3:mutationCoverage (default-cli) @ automated-test-case-generation ---
+[INFO] Root dir is : /Users/ruby/Downloads/automated-test-case-generation
+[INFO] Found plugin : Default csv report plugin
+[INFO] Found plugin : Default xml report plugin
+[INFO] Found plugin : Default html report plugin
+[INFO] Found plugin : Static initializer code detector plugin
+[INFO] Found plugin : Excluded annotations plugin
+[INFO] Found plugin : Try with resources filter
+[INFO] Found plugin : Inlined finally block filter plugin
+[INFO] Found plugin : Implicit null check filter
+[INFO] Found plugin : Method reference null check filter
+[INFO] Found plugin : For each loop filter
+[INFO] Found plugin : Enum junk filter
+[INFO] Found plugin : Record junk mutation filter
+[INFO] Found plugin : String switch filter
+[INFO] Found plugin : Assertions filter
+[INFO] Found plugin : Enum switch filter
+[INFO] Found plugin : Logging calls filter
+[INFO] Found plugin : Infinite for loop filter
+[INFO] Found plugin : Long running iterator loop filter
+[INFO] Found plugin : For loop counter filter
+[INFO] Found plugin : Kotlin junk mutations filter
+[INFO] Found plugin : Groovy junk mutations filter
+[INFO] Found plugin : Max mutations per class limit
+[INFO] Found plugin : Equals shortcut equivalent mutant filter
+[INFO] Found plugin : Trivial return vals equivalence filter
+[INFO] Found plugin : Filters mutants with line number <= 1
+[INFO] Found plugin : Division by one equivalent mutant filter
+[INFO] Found plugin : Lombok junk mutations filter
+[INFO] Found plugin : Filter mutations to defensive wrappers such as unmodifiableCollection on return or field write
+[INFO] Found plugin : Mutant export plugin
+[INFO] Found plugin : Auto add java.awt.headless=true to keep keyboard focus on Mac OS
+[INFO] Found plugin : Auto set number of threads based on machine
+[INFO] Found plugin : Automatically add -ea to launch args to enable assertions
+[INFO] Found plugin : Default build verifier
+[INFO] Found plugin : Detect missing JUnit5 plugin
+[INFO] Found plugin : Detect missing TestNG plugin
+[INFO] Found plugin : Detect missing kotlin plugin
+[INFO] Found plugin : Detect missing spring plugin
+[INFO] Found plugin : Default coverage exporter
+[INFO] Found shared classpath plugin : Default mutation engine
+[INFO] Found shared classpath plugin : JUnit 5 test framework support
+[INFO] Found shared classpath plugin : JUnit plugin
+[INFO] Found shared classpath plugin : Support for mocking frameworks using javassist
+[INFO] Found shared classpath plugin : Reset environment for javassist
+[INFO] Available mutators : EXPERIMENTAL_ARGUMENT_PROPAGATION,FALSE_RETURNS,TRUE_RETURNS,CONDITIONALS_BOUNDARY,CONSTRUCTOR_CALLS,EMPTY_RETURNS,INCREMENTS,INLINE_CONSTS,INVERT_NEGS,MATH,NEGATE_CONDITIONALS,NON_VOID_METHOD_CALLS,NULL_RETURNS,PRIMITIVE_RETURNS,REMOVE_CONDITIONALS_EQUAL_IF,REMOVE_CONDITIONALS_EQUAL_ELSE,REMOVE_CONDITIONALS_ORDER_IF,REMOVE_CONDITIONALS_ORDER_ELSE,VOID_METHOD_CALLS,EXPERIMENTAL_BIG_DECIMAL,EXPERIMENTAL_BIG_INTEGER,EXPERIMENTAL_MEMBER_VARIABLE,EXPERIMENTAL_NAKED_RECEIVER,REMOVE_INCREMENTS,EXPERIMENTAL_SWITCH
+[INFO] Adding org.pitest:pitest-junit5-plugin to SUT classpath
+[INFO] Adding org.pitest:pitest to SUT classpath
+[INFO] Auto adding org.junit.platform:junit-platform-launcher:jar:1.11.4 < central (https://repo.maven.apache.org/maven2, default, releases) to classpath.
+[INFO] Mutating from /Users/ruby/Downloads/automated-test-case-generation/target/classes
+[INFO] Replacing properties in argLine -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/jacoco.exec
+9:56:10 a.m. PIT >> INFO : Verbose logging is disabled. If you encounter a problem, please enable it before reporting an issue.
+9:56:10 a.m. PIT >> INFO : Created 1 mutation test units in pre scan
+9:56:10 a.m. PIT >> INFO : Sending 1 test classes to minion
+9:56:10 a.m. PIT >> INFO : Sent tests to minion
+/-\|/-\|/-\|/9:56:11 a.m. PIT >> INFO : Calculated coverage in 0 seconds.
+9:56:11 a.m. PIT >> INFO : Created 1 mutation test units
+/9:56:12 a.m. PIT >> INFO : Completed in 2 seconds
+================================================================================
+- Mutators
+================================================================================
+> org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+>> Generated 1 Killed 1 (100%)
+> KILLED 1 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator
+>> Generated 3 Killed 3 (100%)
+> KILLED 3 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+================================================================================
+- Timings
+================================================================================
+> pre-scan for mutations : < 1 second
+> scan classpath : < 1 second
+> coverage and dependency analysis : < 1 second
+> build mutation tests : < 1 second
+> run mutation analysis : < 1 second
+--------------------------------------------------------------------------------
+> Total  : 2 seconds
+--------------------------------------------------------------------------------
+================================================================================
+- Statistics
+================================================================================
+>> Line Coverage (for mutated classes only): 15/15 (100%)
+>> Generated 4 mutations Killed 4 (100%)
+>> Mutations with no coverage 0. Test strength 100%
+>> Ran 6 tests (1.5 tests per mutation)
+Enhanced functionality available at https://www.arcmutate.com/
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  7.244 s
+[INFO] Finished at: 2026-12-13T09:56:12-05:00
+[INFO] ------------------------------------------------------------------------
+Saved PIT report: mutation-results/cpt-date/
+
+========================================
+Running PIT: mt-date
+Target classes: com.testing.dateconverter.*
+Target tests: com.testing.dateconverter.mt.DateConverterMetamorphicTest
+========================================
+[INFO] Scanning for projects...
+[INFO] Loaded 24866 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.testing:automated-test-case-generation >-------------
+[INFO] Building automated-test-case-generation 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ automated-test-case-generation ---
+[INFO] Deleting /Users/ruby/Downloads/automated-test-case-generation/target
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (default) @ automated-test-case-generation ---
+[INFO] argLine set to -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/jacoco.exec
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 3 source files with javac [debug target 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 9 source files with javac [debug target 11] to target/test-classes
+[INFO] 
+[INFO] --- pitest:1.17.3:mutationCoverage (default-cli) @ automated-test-case-generation ---
+[INFO] Root dir is : /Users/ruby/Downloads/automated-test-case-generation
+[INFO] Found plugin : Default csv report plugin
+[INFO] Found plugin : Default xml report plugin
+[INFO] Found plugin : Default html report plugin
+[INFO] Found plugin : Static initializer code detector plugin
+[INFO] Found plugin : Excluded annotations plugin
+[INFO] Found plugin : Try with resources filter
+[INFO] Found plugin : Inlined finally block filter plugin
+[INFO] Found plugin : Implicit null check filter
+[INFO] Found plugin : Method reference null check filter
+[INFO] Found plugin : For each loop filter
+[INFO] Found plugin : Enum junk filter
+[INFO] Found plugin : Record junk mutation filter
+[INFO] Found plugin : String switch filter
+[INFO] Found plugin : Assertions filter
+[INFO] Found plugin : Enum switch filter
+[INFO] Found plugin : Logging calls filter
+[INFO] Found plugin : Infinite for loop filter
+[INFO] Found plugin : Long running iterator loop filter
+[INFO] Found plugin : For loop counter filter
+[INFO] Found plugin : Kotlin junk mutations filter
+[INFO] Found plugin : Groovy junk mutations filter
+[INFO] Found plugin : Max mutations per class limit
+[INFO] Found plugin : Equals shortcut equivalent mutant filter
+[INFO] Found plugin : Trivial return vals equivalence filter
+[INFO] Found plugin : Filters mutants with line number <= 1
+[INFO] Found plugin : Division by one equivalent mutant filter
+[INFO] Found plugin : Lombok junk mutations filter
+[INFO] Found plugin : Filter mutations to defensive wrappers such as unmodifiableCollection on return or field write
+[INFO] Found plugin : Mutant export plugin
+[INFO] Found plugin : Auto add java.awt.headless=true to keep keyboard focus on Mac OS
+[INFO] Found plugin : Auto set number of threads based on machine
+[INFO] Found plugin : Automatically add -ea to launch args to enable assertions
+[INFO] Found plugin : Default build verifier
+[INFO] Found plugin : Detect missing JUnit5 plugin
+[INFO] Found plugin : Detect missing TestNG plugin
+[INFO] Found plugin : Detect missing kotlin plugin
+[INFO] Found plugin : Detect missing spring plugin
+[INFO] Found plugin : Default coverage exporter
+[INFO] Found shared classpath plugin : Default mutation engine
+[INFO] Found shared classpath plugin : JUnit 5 test framework support
+[INFO] Found shared classpath plugin : JUnit plugin
+[INFO] Found shared classpath plugin : Support for mocking frameworks using javassist
+[INFO] Found shared classpath plugin : Reset environment for javassist
+[INFO] Available mutators : EXPERIMENTAL_ARGUMENT_PROPAGATION,FALSE_RETURNS,TRUE_RETURNS,CONDITIONALS_BOUNDARY,CONSTRUCTOR_CALLS,EMPTY_RETURNS,INCREMENTS,INLINE_CONSTS,INVERT_NEGS,MATH,NEGATE_CONDITIONALS,NON_VOID_METHOD_CALLS,NULL_RETURNS,PRIMITIVE_RETURNS,REMOVE_CONDITIONALS_EQUAL_IF,REMOVE_CONDITIONALS_EQUAL_ELSE,REMOVE_CONDITIONALS_ORDER_IF,REMOVE_CONDITIONALS_ORDER_ELSE,VOID_METHOD_CALLS,EXPERIMENTAL_BIG_DECIMAL,EXPERIMENTAL_BIG_INTEGER,EXPERIMENTAL_MEMBER_VARIABLE,EXPERIMENTAL_NAKED_RECEIVER,REMOVE_INCREMENTS,EXPERIMENTAL_SWITCH
+[INFO] Adding org.pitest:pitest-junit5-plugin to SUT classpath
+[INFO] Adding org.pitest:pitest to SUT classpath
+[INFO] Auto adding org.junit.platform:junit-platform-launcher:jar:1.11.4 < central (https://repo.maven.apache.org/maven2, default, releases) to classpath.
+[INFO] Mutating from /Users/ruby/Downloads/automated-test-case-generation/target/classes
+[INFO] Replacing properties in argLine -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/jacoco.exec
+9:56:18 a.m. PIT >> INFO : Verbose logging is disabled. If you encounter a problem, please enable it before reporting an issue.
+9:56:18 a.m. PIT >> INFO : Created 1 mutation test units in pre scan
+9:56:18 a.m. PIT >> INFO : Sending 1 test classes to minion
+9:56:18 a.m. PIT >> INFO : Sent tests to minion
+/-\9:56:19 a.m. PIT >> INFO : Calculated coverage in 1 seconds.
+9:56:19 a.m. PIT >> INFO : Created 1 mutation test units
+/9:56:20 a.m. PIT >> INFO : Completed in 2 seconds
+================================================================================
+- Mutators
+================================================================================
+> org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+>> Generated 1 Killed 1 (100%)
+> KILLED 1 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator
+>> Generated 3 Killed 3 (100%)
+> KILLED 3 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+================================================================================
+- Timings
+================================================================================
+> pre-scan for mutations : < 1 second
+> scan classpath : < 1 second
+> coverage and dependency analysis : 1 seconds
+> build mutation tests : < 1 second
+> run mutation analysis : 1 seconds
+--------------------------------------------------------------------------------
+> Total  : 2 seconds
+--------------------------------------------------------------------------------
+================================================================================
+- Statistics
+================================================================================
+>> Line Coverage (for mutated classes only): 11/15 (73%)
+>> Generated 4 mutations Killed 4 (100%)
+>> Mutations with no coverage 0. Test strength 100%
+>> Ran 4 tests (1 tests per mutation)
+Enhanced functionality available at https://www.arcmutate.com/
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.708 s
+[INFO] Finished at: 2026-12-13T09:56:20-05:00
+[INFO] ------------------------------------------------------------------------
+Saved PIT report: mutation-results/mt-date/
+
+========================================
+ALL EIGHT PIT RUNS COMPLETED
+========================================
+mutation-results/ct-quadratic/index.html
+mutation-results/ct-quadratic/run.log
+mutation-results/ct-quadratic/style.css
+mutation-results/baseline-date/index.html
+mutation-results/baseline-date/run.log
+mutation-results/baseline-date/style.css
+mutation-results/combined-quadratic/index.html
+mutation-results/combined-quadratic/run.log
+mutation-results/combined-quadratic/style.css
+mutation-results/cpt-date/index.html
+mutation-results/cpt-date/run.log
+mutation-results/cpt-date/style.css
+mutation-results/baseline-quadratic/index.html
+mutation-results/baseline-quadratic/run.log
+mutation-results/baseline-quadratic/style.css
+mutation-results/ct-date/index.html
+mutation-results/ct-date/run.log
+mutation-results/ct-date/style.css
+mutation-results/mt-date/index.html
+mutation-results/mt-date/run.log
+mutation-results/mt-date/style.css
+mutation-results/cpt-quadratic/index.html
+mutation-results/cpt-quadratic/run.log
+mutation-results/cpt-quadratic/style.css
+mutation-results/mt-quadratic/index.html
+mutation-results/mt-quadratic/run.log
+mutation-results/mt-quadratic/style.css
+mutation-results/combined-date/index.html
+mutation-results/combined-date/run.log
+mutation-results/combined-date/style.css
+PASS: All eight PIT reports exist.
+
+STEP 4: Running timing experiment (8 suites x 5 repetitions)
+Quadratic CT generated 10 pairwise tests.
+Date Converter CT generated 9 pairwise tests.
+Quadratic CT generated 10 pairwise tests.
+Date Converter CT generated 9 pairwise tests.
+Quadratic CT generated 10 pairwise tests.
+Date Converter CT generated 9 pairwise tests.
+Quadratic CT generated 10 pairwise tests.
+Date Converter CT generated 9 pairwise tests.
+Quadratic CT generated 10 pairwise tests.
+Date Converter CT generated 9 pairwise tests.
+
+========== TIMING RUN 1/5 ==========
+
+Running Quadratic Baseline...
+Completed in 0.072000 seconds
+
+Running Quadratic CT...
+Completed in 0.088000 seconds
+
+Running Quadratic CPT...
+Completed in 0.059000 seconds
+
+Running Quadratic MT...
+Completed in 0.055000 seconds
+
+Running Date Baseline...
+Completed in 0.083000 seconds
+
+Running Date CT...
+Completed in 0.095000 seconds
+
+Running Date CPT...
+Completed in 0.075000 seconds
+
+Running Date MT...
+Completed in 0.066000 seconds
+
+========== TIMING RUN 2/5 ==========
+
+Running Quadratic Baseline...
+Completed in 0.072000 seconds
+
+Running Quadratic CT...
+Completed in 0.220000 seconds
+
+Running Quadratic CPT...
+Completed in 0.160000 seconds
+
+Running Quadratic MT...
+Completed in 0.246000 seconds
+
+Running Date Baseline...
+Completed in 0.156000 seconds
+
+Running Date CT...
+Completed in 0.297000 seconds
+
+Running Date CPT...
+Completed in 0.114000 seconds
+
+Running Date MT...
+Completed in 0.151000 seconds
+
+========== TIMING RUN 3/5 ==========
+
+Running Quadratic Baseline...
+Completed in 0.075000 seconds
+
+Running Quadratic CT...
+Completed in 0.112000 seconds
+
+Running Quadratic CPT...
+Completed in 0.187000 seconds
+
+Running Quadratic MT...
+Completed in 0.084000 seconds
+
+Running Date Baseline...
+Completed in 0.105000 seconds
+
+Running Date CT...
+Completed in 0.124000 seconds
+
+Running Date CPT...
+Completed in 0.073000 seconds
+
+Running Date MT...
+Completed in 0.076000 seconds
+
+========== TIMING RUN 4/5 ==========
+
+Running Quadratic Baseline...
+Completed in 0.064000 seconds
+
+Running Quadratic CT...
+Completed in 0.167000 seconds
+
+Running Quadratic CPT...
+Completed in 0.074000 seconds
+
+Running Quadratic MT...
+Completed in 0.427000 seconds
+
+Running Date Baseline...
+Completed in 0.077000 seconds
+
+Running Date CT...
+Completed in 0.245000 seconds
+
+Running Date CPT...
+Completed in 0.094000 seconds
+
+Running Date MT...
+Completed in 0.125000 seconds
+
+========== TIMING RUN 5/5 ==========
+
+Running Quadratic Baseline...
+Completed in 0.083000 seconds
+
+Running Quadratic CT...
+Completed in 0.146000 seconds
+
+Running Quadratic CPT...
+Completed in 0.078000 seconds
+
+Running Quadratic MT...
+Completed in 0.066000 seconds
+
+Running Date Baseline...
+Completed in 0.146000 seconds
+
+Running Date CT...
+Completed in 0.132000 seconds
+
+Running Date CPT...
+Completed in 0.085000 seconds
+
+Running Date MT...
+Completed in 0.066000 seconds
+
+========== TIMING SUMMARY ==========
+Quadratic  Baseline   Mean: 0.073200s  SD: 0.006112s
+Quadratic  CT         Mean: 0.146600s  SD: 0.045684s
+Quadratic  CPT        Mean: 0.111600s  SD: 0.051647s
+Quadratic  MT         Mean: 0.175600s  SD: 0.143600s
+Date       Baseline   Mean: 0.113400s  SD: 0.032240s
+Date       CT         Mean: 0.178600s  SD: 0.078191s
+Date       CPT        Mean: 0.088200s  SD: 0.014932s
+Date       MT         Mean: 0.096800s  SD: 0.034822s
+
+Saved:
+timing-results/raw-times.csv
+timing-results/timing-summary.csv
+
+Raw timing measurements: 40
+Timing summary rows: 8
+PASS: All 40 timing measurements and 8 summaries exist.
+
+==========================================
+REPLICATION COMPLETED SUCCESSFULLY
+==========================================
+
+Generated results:
+- Full test and combined coverage log: replication-results/
+- Combined JaCoCo report: replication-results/combined-jacoco/
+- Individual JaCoCo CSV files: coverage-results/
+- Individual PIT reports: mutation-results/
+- Raw timing measurements: timing-results/raw-times.csv
+- Timing summary: timing-results/timing-summary.csv
+
+All validation checks passed.

@@ -1,0 +1,6 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+automated-test-case-generation,com.testing,App,7,0,0,0,3,0,2,0,2,0
+automated-test-case-generation,com.testing.dateconverter,DateConverter,18,31,3,3,4,11,3,3,0,3
+automated-test-case-generation,com.testing.quadratic,QuadraticSolver.Result,33,0,0,0,12,0,6,0,6,0
+automated-test-case-generation,com.testing.quadratic,QuadraticSolver,151,0,16,0,25,0,10,0,2,0
+automated-test-case-generation,com.testing.quadratic,QuadraticSolver.SolutionType,64,0,0,0,7,0,1,0,1,0

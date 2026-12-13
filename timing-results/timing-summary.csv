@@ -1,0 +1,9 @@
+program,approach,runs,mean_seconds,std_dev_seconds
+Quadratic,Baseline,5,0.0732,0.006112
+Quadratic,CT,5,0.1466,0.045684
+Quadratic,CPT,5,0.1116,0.051647
+Quadratic,MT,5,0.1756,0.1436
+Date,Baseline,5,0.1134,0.03224
+Date,CT,5,0.1786,0.078191
+Date,CPT,5,0.0882,0.014932
+Date,MT,5,0.0968,0.034822

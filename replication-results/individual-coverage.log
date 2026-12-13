@@ -1,0 +1,531 @@
+
+========================================
+Running baseline-quadratic
+Test class: com.testing.quadratic.QuadraticSolverTest
+========================================
+[INFO] Scanning for projects...
+[INFO] Loaded 24866 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.testing:automated-test-case-generation >-------------
+[INFO] Building automated-test-case-generation 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ automated-test-case-generation ---
+[INFO] Deleting /Users/ruby/Downloads/automated-test-case-generation/target
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (default) @ automated-test-case-generation ---
+[INFO] argLine set to -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/baseline-quadratic.exec
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 3 source files with javac [debug target 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 9 source files with javac [debug target 11] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ automated-test-case-generation ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.testing.quadratic.QuadraticSolverTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.070 s -- in com.testing.quadratic.QuadraticSolverTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (default-cli) @ automated-test-case-generation ---
+[INFO] Loading execution data file /Users/ruby/Downloads/automated-test-case-generation/target/baseline-quadratic.exec
+[INFO] Analyzed bundle 'automated-test-case-generation' with 5 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.065 s
+[INFO] Finished at: 2026-12-13T09:54:20-05:00
+[INFO] ------------------------------------------------------------------------
+Saved:
+  CSV:  jacoco-results/baseline-quadratic/jacoco.csv
+  HTML: jacoco-results/baseline-quadratic/index.html
+  XML:  jacoco-results/baseline-quadratic/jacoco.xml
+  EXEC: jacoco-exec/baseline-quadratic.exec
+
+========================================
+Running baseline-date
+Test class: com.testing.dateconverter.DateConverterTest
+========================================
+[INFO] Scanning for projects...
+[INFO] Loaded 24866 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.testing:automated-test-case-generation >-------------
+[INFO] Building automated-test-case-generation 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ automated-test-case-generation ---
+[INFO] Deleting /Users/ruby/Downloads/automated-test-case-generation/target
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (default) @ automated-test-case-generation ---
+[INFO] argLine set to -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/baseline-date.exec
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 3 source files with javac [debug target 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 9 source files with javac [debug target 11] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ automated-test-case-generation ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.testing.dateconverter.DateConverterTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.083 s -- in com.testing.dateconverter.DateConverterTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (default-cli) @ automated-test-case-generation ---
+[INFO] Loading execution data file /Users/ruby/Downloads/automated-test-case-generation/target/baseline-date.exec
+[INFO] Analyzed bundle 'automated-test-case-generation' with 5 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.646 s
+[INFO] Finished at: 2026-12-13T09:54:27-05:00
+[INFO] ------------------------------------------------------------------------
+Saved:
+  CSV:  jacoco-results/baseline-date/jacoco.csv
+  HTML: jacoco-results/baseline-date/index.html
+  XML:  jacoco-results/baseline-date/jacoco.xml
+  EXEC: jacoco-exec/baseline-date.exec
+
+========================================
+Running ct-quadratic
+Test class: com.testing.quadratic.ct.QuadraticCombinatorialTest
+========================================
+[INFO] Scanning for projects...
+[INFO] Loaded 24866 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.testing:automated-test-case-generation >-------------
+[INFO] Building automated-test-case-generation 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ automated-test-case-generation ---
+[INFO] Deleting /Users/ruby/Downloads/automated-test-case-generation/target
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (default) @ automated-test-case-generation ---
+[INFO] argLine set to -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/ct-quadratic.exec
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 3 source files with javac [debug target 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 9 source files with javac [debug target 11] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ automated-test-case-generation ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.testing.quadratic.ct.QuadraticCombinatorialTest
+Quadratic CT generated 10 pairwise tests.
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.127 s -- in com.testing.quadratic.ct.QuadraticCombinatorialTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (default-cli) @ automated-test-case-generation ---
+[INFO] Loading execution data file /Users/ruby/Downloads/automated-test-case-generation/target/ct-quadratic.exec
+[INFO] Analyzed bundle 'automated-test-case-generation' with 5 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.718 s
+[INFO] Finished at: 2026-12-13T09:54:31-05:00
+[INFO] ------------------------------------------------------------------------
+Saved:
+  CSV:  jacoco-results/ct-quadratic/jacoco.csv
+  HTML: jacoco-results/ct-quadratic/index.html
+  XML:  jacoco-results/ct-quadratic/jacoco.xml
+  EXEC: jacoco-exec/ct-quadratic.exec
+
+========================================
+Running ct-date
+Test class: com.testing.dateconverter.ct.DateConverterCombinatorialTest
+========================================
+[INFO] Scanning for projects...
+[INFO] Loaded 24866 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.testing:automated-test-case-generation >-------------
+[INFO] Building automated-test-case-generation 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ automated-test-case-generation ---
+[INFO] Deleting /Users/ruby/Downloads/automated-test-case-generation/target
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (default) @ automated-test-case-generation ---
+[INFO] argLine set to -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/ct-date.exec
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 3 source files with javac [debug target 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 9 source files with javac [debug target 11] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ automated-test-case-generation ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.testing.dateconverter.ct.DateConverterCombinatorialTest
+Date Converter CT generated 9 pairwise tests.
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.140 s -- in com.testing.dateconverter.ct.DateConverterCombinatorialTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (default-cli) @ automated-test-case-generation ---
+[INFO] Loading execution data file /Users/ruby/Downloads/automated-test-case-generation/target/ct-date.exec
+[INFO] Analyzed bundle 'automated-test-case-generation' with 5 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.369 s
+[INFO] Finished at: 2026-12-13T09:54:39-05:00
+[INFO] ------------------------------------------------------------------------
+Saved:
+  CSV:  jacoco-results/ct-date/jacoco.csv
+  HTML: jacoco-results/ct-date/index.html
+  XML:  jacoco-results/ct-date/jacoco.xml
+  EXEC: jacoco-exec/ct-date.exec
+
+========================================
+Running cpt-quadratic
+Test class: com.testing.quadratic.cpt.QuadraticCategoryPartitionTest
+========================================
+[INFO] Scanning for projects...
+[INFO] Loaded 24866 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.testing:automated-test-case-generation >-------------
+[INFO] Building automated-test-case-generation 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ automated-test-case-generation ---
+[INFO] Deleting /Users/ruby/Downloads/automated-test-case-generation/target
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (default) @ automated-test-case-generation ---
+[INFO] argLine set to -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/cpt-quadratic.exec
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 3 source files with javac [debug target 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 9 source files with javac [debug target 11] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ automated-test-case-generation ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.testing.quadratic.cpt.QuadraticCategoryPartitionTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.123 s -- in com.testing.quadratic.cpt.QuadraticCategoryPartitionTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (default-cli) @ automated-test-case-generation ---
+[INFO] Loading execution data file /Users/ruby/Downloads/automated-test-case-generation/target/cpt-quadratic.exec
+[INFO] Analyzed bundle 'automated-test-case-generation' with 5 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.492 s
+[INFO] Finished at: 2026-12-13T09:54:47-05:00
+[INFO] ------------------------------------------------------------------------
+Saved:
+  CSV:  jacoco-results/cpt-quadratic/jacoco.csv
+  HTML: jacoco-results/cpt-quadratic/index.html
+  XML:  jacoco-results/cpt-quadratic/jacoco.xml
+  EXEC: jacoco-exec/cpt-quadratic.exec
+
+========================================
+Running cpt-date
+Test class: com.testing.dateconverter.cpt.DateConverterCategoryPartitionTest
+========================================
+[INFO] Scanning for projects...
+[INFO] Loaded 24866 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.testing:automated-test-case-generation >-------------
+[INFO] Building automated-test-case-generation 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ automated-test-case-generation ---
+[INFO] Deleting /Users/ruby/Downloads/automated-test-case-generation/target
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (default) @ automated-test-case-generation ---
+[INFO] argLine set to -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/cpt-date.exec
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 3 source files with javac [debug target 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 9 source files with javac [debug target 11] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ automated-test-case-generation ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.testing.dateconverter.cpt.DateConverterCategoryPartitionTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.126 s -- in com.testing.dateconverter.cpt.DateConverterCategoryPartitionTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (default-cli) @ automated-test-case-generation ---
+[INFO] Loading execution data file /Users/ruby/Downloads/automated-test-case-generation/target/cpt-date.exec
+[INFO] Analyzed bundle 'automated-test-case-generation' with 5 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.037 s
+[INFO] Finished at: 2026-12-13T09:54:55-05:00
+[INFO] ------------------------------------------------------------------------
+Saved:
+  CSV:  jacoco-results/cpt-date/jacoco.csv
+  HTML: jacoco-results/cpt-date/index.html
+  XML:  jacoco-results/cpt-date/jacoco.xml
+  EXEC: jacoco-exec/cpt-date.exec
+
+========================================
+Running mt-quadratic
+Test class: com.testing.quadratic.mt.QuadraticMetamorphicTest
+========================================
+[INFO] Scanning for projects...
+[INFO] Loaded 24866 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.testing:automated-test-case-generation >-------------
+[INFO] Building automated-test-case-generation 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ automated-test-case-generation ---
+[INFO] Deleting /Users/ruby/Downloads/automated-test-case-generation/target
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (default) @ automated-test-case-generation ---
+[INFO] argLine set to -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/mt-quadratic.exec
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 3 source files with javac [debug target 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 9 source files with javac [debug target 11] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ automated-test-case-generation ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.testing.quadratic.mt.QuadraticMetamorphicTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.124 s -- in com.testing.quadratic.mt.QuadraticMetamorphicTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (default-cli) @ automated-test-case-generation ---
+[INFO] Loading execution data file /Users/ruby/Downloads/automated-test-case-generation/target/mt-quadratic.exec
+[INFO] Analyzed bundle 'automated-test-case-generation' with 5 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.281 s
+[INFO] Finished at: 2026-12-13T09:55:01-05:00
+[INFO] ------------------------------------------------------------------------
+Saved:
+  CSV:  jacoco-results/mt-quadratic/jacoco.csv
+  HTML: jacoco-results/mt-quadratic/index.html
+  XML:  jacoco-results/mt-quadratic/jacoco.xml
+  EXEC: jacoco-exec/mt-quadratic.exec
+
+========================================
+Running mt-date
+Test class: com.testing.dateconverter.mt.DateConverterMetamorphicTest
+========================================
+[INFO] Scanning for projects...
+[INFO] Loaded 24866 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.testing:automated-test-case-generation >-------------
+[INFO] Building automated-test-case-generation 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ automated-test-case-generation ---
+[INFO] Deleting /Users/ruby/Downloads/automated-test-case-generation/target
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (default) @ automated-test-case-generation ---
+[INFO] argLine set to -javaagent:/Users/ruby/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/Users/ruby/Downloads/automated-test-case-generation/target/mt-date.exec
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 3 source files with javac [debug target 11] to target/classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ automated-test-case-generation ---
+[INFO] skip non existing resourceDirectory /Users/ruby/Downloads/automated-test-case-generation/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ automated-test-case-generation ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 9 source files with javac [debug target 11] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ automated-test-case-generation ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.testing.dateconverter.mt.DateConverterMetamorphicTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.082 s -- in com.testing.dateconverter.mt.DateConverterMetamorphicTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (default-cli) @ automated-test-case-generation ---
+[INFO] Loading execution data file /Users/ruby/Downloads/automated-test-case-generation/target/mt-date.exec
+[INFO] Analyzed bundle 'automated-test-case-generation' with 5 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.401 s
+[INFO] Finished at: 2026-12-13T09:55:06-05:00
+[INFO] ------------------------------------------------------------------------
+Saved:
+  CSV:  jacoco-results/mt-date/jacoco.csv
+  HTML: jacoco-results/mt-date/index.html
+  XML:  jacoco-results/mt-date/jacoco.xml
+  EXEC: jacoco-exec/mt-date.exec
+
+========================================
+ALL EIGHT COVERAGE RUNS COMPLETED
+========================================
+Execution data:
+total 448
+-rw-r--r--@ 1 ruby  staff    24K Dec 13 09:54 baseline-date.exec
+-rw-r--r--@ 1 ruby  staff    25K Dec 13 09:54 baseline-quadratic.exec
+-rw-r--r--@ 1 ruby  staff    24K Dec 13 09:54 cpt-date.exec
+-rw-r--r--@ 1 ruby  staff    25K Dec 13 09:54 cpt-quadratic.exec
+-rw-r--r--@ 1 ruby  staff    25K Dec 13 09:54 ct-date.exec
+-rw-r--r--@ 1 ruby  staff    25K Dec 13 09:54 ct-quadratic.exec
+-rw-r--r--@ 1 ruby  staff    24K Dec 13 09:55 mt-date.exec
+-rw-r--r--@ 1 ruby  staff    25K Dec 13 09:55 mt-quadratic.exec
+Coverage reports:
+jacoco-results/mt/jacoco.csv
+jacoco-results/mt/jacoco.xml
+jacoco-results/ct-quadratic/jacoco.csv
+jacoco-results/ct-quadratic/jacoco.xml
+jacoco-results/cpt/jacoco.csv
+jacoco-results/cpt/jacoco.xml
+jacoco-results/baseline-date/jacoco.csv
+jacoco-results/baseline-date/jacoco.xml
+jacoco-results/cpt-date/jacoco.csv
+jacoco-results/cpt-date/jacoco.xml
+jacoco-results/baseline-quadratic/jacoco.csv
+jacoco-results/baseline-quadratic/jacoco.xml
+jacoco-results/ct/jacoco.csv
+jacoco-results/ct/jacoco.xml
+jacoco-results/baseline/jacoco.csv
+jacoco-results/baseline/jacoco.xml
+jacoco-results/ct-date/jacoco.csv
+jacoco-results/ct-date/jacoco.xml
+jacoco-results/mt-date/jacoco.csv
+jacoco-results/mt-date/jacoco.xml
+jacoco-results/cpt-quadratic/jacoco.csv
+jacoco-results/cpt-quadratic/jacoco.xml
+jacoco-results/combined/jacoco.csv
+jacoco-results/combined/jacoco.xml
+jacoco-results/mt-quadratic/jacoco.csv
+jacoco-results/mt-quadratic/jacoco.xml
