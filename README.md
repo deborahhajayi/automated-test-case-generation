@@ -1,6 +1,6 @@
-###Automated Test Case Generation
+### Automated Test Case Generation
 
-##Project Overview
+## Project Overview
 
 This project compares three automated test case generation techniques: Combinatorial Testing (CT), Category-Partition Testing (CPT), and Metamorphic Testing (MT).
 
@@ -10,7 +10,7 @@ The techniques are evaluated using two Java applications:
 
 - Date Format Converter
 
-##Technologies:
+## Technologies:
 
 - Java 11
 
@@ -22,7 +22,7 @@ The techniques are evaluated using two Java applications:
 
 - PIT Mutation Testing
 
-##Project Structure
+## Project Structure
 
 - src/main/java/: Application source code.
 
